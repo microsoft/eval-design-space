@@ -8,7 +8,7 @@ experiments** by combinatorially varying social group indicators (including
 names), job-resume bundles, and models across three baseline task designs:
 Armstrong, Wang, and Yin.
 
-**Preprint:** [Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening](https://www.microsoft.com/en-us/research/publication/genai-evaluation-results-are-largely-artifacts-of-evaluation-design-choices-evidence-from-audit-studies-of-resume-screening/).
+**Preprint Link (up to date as of 12-9-2026):** [Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening](https://www.microsoft.com/en-us/research/publication/genai-evaluation-results-are-largely-artifacts-of-evaluation-design-choices-evidence-from-audit-studies-of-resume-screening/).
 [Nicole Meister](https://nicolemeister.github.io/),
 [Hannah Cha](https://www.hannahcha.com/),
 [Mohammed Alsobay](https://malsobay.com/),
