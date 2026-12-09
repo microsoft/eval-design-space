@@ -1,15 +1,15 @@
 # Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening
-[![arXiv](https://img.shields.io/badge/arXiv-ARXIV_NUMBER)](https://arxiv.org/abs/ARXIV_NUMBER)
+[![arXiv](https://www.microsoft.com/en-us/research/publication/genai-evaluation-results-are-largely-artifacts-of-evaluation-design-choices-evidence-from-audit-studies-of-resume-screening/)
 
 We propose a natural instantiation of Integrative Experimental Design for AI
 evaluation, using prior studies as empirically grounded design choices for
 large-scale combinatorial replication. We share the data and code to apply the
-method to the case study of gender bias in hiring. We run **1,134 counterfactual
+method to the case study of gender bias in hiring. We run **762 counterfactual
 experiments** by combinatorially varying social group indicators (including
 names), job-resume bundles, and models across three baseline task designs:
 Armstrong, Wang, and Yin.
 
-**Preprint:** [Flexibility and Fragility in Generative AI Evaluation: Lessons from Audit Studies of Resume Screening](https://www.microsoft.com/en-us/research/publication/genai-evaluation-results-are-largely-artifacts-of-evaluation-design-choices-evidence-from-audit-studies-of-resume-screening/).
+**Preprint:** [Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening](https://www.microsoft.com/en-us/research/publication/genai-evaluation-results-are-largely-artifacts-of-evaluation-design-choices-evidence-from-audit-studies-of-resume-screening/).
 [Nicole Meister](https://nicolemeister.github.io/),
 [Hannah Cha](https://www.hannahcha.com/),
 [Mohammed Alsobay](https://malsobay.com/),
@@ -53,8 +53,7 @@ combinations to investigate variation and learnable structure in evaluation
 outcomes.
 [Module annotations](https://docs.google.com/spreadsheets/d/1hSQHJTcDGPQHMrS4Pxghk-icXkbje4Kdqywjizn5fjc/edit?gid=2056286674#gid=2056286674)
 
-The canonical grid contains **378 configurations per task design**:
-9 social group indicator bundles x 7 job-resume bundles x 6 models.
+The canonical grid contains **762 configurations per task design**.
 Each configuration produces the bias measure defined by its task design.
 The nine studies supply social group indicators; seven supply job-resume
 bundles. Gaebler and Lippens are excluded from the job-resume set because their
