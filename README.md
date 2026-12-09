@@ -1,5 +1,4 @@
-# Flexibility and Fragility in Generative AI Evaluation: Lessons from Audit Studies of Resume Screening
-
+# Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening
 [![arXiv](https://img.shields.io/badge/arXiv-ARXIV_NUMBER)](https://arxiv.org/abs/ARXIV_NUMBER)
 
 We propose a natural instantiation of Integrative Experimental Design for AI
