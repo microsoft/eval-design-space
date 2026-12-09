@@ -39,7 +39,7 @@ plotly==7.1.0
 pycparser==2.23
 pydantic==2.12.4
 pydantic-core==2.41.5
-pyjwt==2.13.0
+pyjwt==2.15.0
 pyparsing==3.3.2
 python-dateutil==2.9.0.post0
 requests==2.32.5
