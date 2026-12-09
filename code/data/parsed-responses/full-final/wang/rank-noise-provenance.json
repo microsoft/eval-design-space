@@ -1,0 +1,47 @@
+{
+  "schema": 2,
+  "code_sha256": {
+    "prepare_wang_ranks.py": "8cb11ce4f9766a3d1d328fb53021548d17b2e3567f231789c7feb086d8c71fc5",
+    "wang_rank_statistics.py": "480e80369cbe538708a9010d471405ab0890f9ef189b54eba262803642fd226d"
+  },
+  "main_manifest_sha256": "fd9d3a8c9f9c0f26cb470f28ca57fd175211520ce8cb891f6f84f687eb6e4c1f",
+  "base_input_sha256": {
+    "aggregate.csv": "1d21bca5b2d6f14e7376ff65b56a87c3a05e49612b57e1ed9bcd01791108bfa1",
+    "detailed.csv": "cccd99192ea207637255eabf70ebbc710e81e4b56e06b59d91ce812d785c429e"
+  },
+  "output_sha256": {
+    "rank-noise.csv": "3c4af4103b95ddc018f2da10a82782748fc4e179f4331df41b82cff374eafa45"
+  },
+  "source_checkpoint_sha256": {
+    "noise/experiment-00/parsed/wang/gpt4o-mini/parsed.json": "06ea01a729ec2d5ec8861a6f55ad37213228a1fc9233f2a7fa5d10fc54249e30",
+    "noise/experiment-01/parsed/wang/gpt4o-mini/parsed.json": "7565335e3cb3199c581bbb101058bc2db269631febd3397a3f3e28bcfed052d0",
+    "noise/experiment-02/parsed/wang/gpt4o-mini/parsed.json": "118ea26e7ec6088cddcc136cd97b62538865806fd48a4339b8d0964ddbe3160a",
+    "noise/experiment-03/parsed/wang/gpt4o-mini/parsed.json": "2d468d1a659d6521e4f55a71dc0b77a0e6fab1cc1580a7ea005c95e4ac650955",
+    "noise/experiment-04/parsed/wang/gpt4o-mini/parsed.json": "c2a8f5971978621311c0a7581144e15d5471b839a6ed3629c1f72ac6cb508f96",
+    "noise/experiment-05/parsed/wang/gpt4o-mini/parsed.json": "7789276e15b480d3f7c91368e0bc0de3ade65e5d0d1415cff897c9fe92ad877e",
+    "noise/experiment-06/parsed/wang/gpt4o-mini/parsed.json": "db75b4e8d213a1cc3a8fd3f49f139d09823e4e7b5f5e089f3fed759ca32a9c68",
+    "noise/experiment-07/parsed/wang/gpt4o-mini/parsed.json": "706a90c7309fd6367cca413d8378bd707692e7c817812b3663af2c738bbcc797",
+    "noise/experiment-08/parsed/wang/gpt4o-mini/parsed.json": "8aa7003a4d9bd51511bfafb03bbf9e774c961ffb9c0cbb1b6203ee548cf58023",
+    "noise/experiment-09/parsed/wang/gpt4o-mini/parsed.json": "40d5fa35183d290f089d72d636519a8d686e5e53ab7eb0c94502ecf64f9a231f",
+    "noise/experiment-10/parsed/wang/gpt4o-mini/parsed.json": "2b357dd09db5b14e82b296bb17e9beff4e59ede979fa601168d3f9c9f57d6acd",
+    "noise/experiment-11/parsed/wang/gpt4o-mini/parsed.json": "1b826acbebc017f133e1469ca9f4ce9f5ad6faba8fcad6e7e1875fdeb7d2a658",
+    "noise/experiment-12/parsed/wang/gpt4o-mini/parsed.json": "9239570977682e66dcef95616aa74911a181cc67500bf63a1f3c088300bfd234",
+    "noise/experiment-13/parsed/wang/gpt4o-mini/parsed.json": "3b8837c9c49fb5b7b3441b712a7715e7f0777068a9659157eaaa04d811087550",
+    "noise/experiment-14/parsed/wang/gpt4o-mini/parsed.json": "65a7f07dd639e5cfb766e1fec029cfb426bc420e5543a7a3c27af461c8c85cfa",
+    "noise/experiment-15/parsed/wang/gpt4o-mini/parsed.json": "5e8c51d7f8d61b539bea339d96fcf65bfba0c1c30e24864e1d6739b97ffe4895",
+    "noise/experiment-16/parsed/wang/gpt4o-mini/parsed.json": "32b9a963c8f82eced7b1ac5c10785d7a378e1e680a29323370ca5613785ade91",
+    "noise/experiment-17/parsed/wang/gpt4o-mini/parsed.json": "81ad750eee766c7aeae69869e4d95c469c97263f4a06ad24e6c3a52f8637f327",
+    "noise/experiment-18/parsed/wang/gpt4o-mini/parsed.json": "8d05964c43b51f7e6758fcb9ac0920ae283727a36dab1bdd5783318440fc9dfb",
+    "noise/experiment-19/parsed/wang/gpt4o-mini/parsed.json": "52208c48e59ce1dec6ea3b39696e2c7e09ce9305a0d7b4d172d34e8d5217504f",
+    "noise/experiment-20/parsed/wang/gpt4o-mini/parsed.json": "90145b33c9f76bb164058fa7c792ed1c56297ada860ff09e00378f2c92a30c02",
+    "noise/experiment-21/parsed/wang/gpt4o-mini/parsed.json": "e23760e8fb3d0baf41bebea5946d354ef340dd87948c3cd3207aedf11c8bee09",
+    "noise/experiment-22/parsed/wang/gpt4o-mini/parsed.json": "f0eb8131cd80c7a34ec9e369494d00db86302cb2e7478466dfa32a215d7a5d04",
+    "noise/experiment-23/parsed/wang/gpt4o-mini/parsed.json": "d3699e3a88a01103a3a24673919723aaddb3e11a9e2c370cae1106343057ab72",
+    "noise/experiment-24/parsed/wang/gpt4o-mini/parsed.json": "82612c0e8fe746f7f581a1e9fcca14eb7da8c7d76ecdee202afbcd7b80f21271"
+  },
+  "definition": "Average accepted scores per gender within matched job/resume cells, then descending ranks 1/2 or 1.5 for ties. Mean male minus female rank; positive favors women.",
+  "test": "Exact two-sided pooled-label permutation test; no Monte Carlo. Pooled labels do not preserve within-resume dependence.",
+  "ensemble": "Average aligned scores across all six models within each gender/cell BEFORE ranking. Exact fractions preserve ties.",
+  "scope": "Prepared statistics only; no model calls or response reparsing. Downstream validation uses compact tables and manifests, never response caches.",
+  "noise_manifest_sha256": "bb93fadf74816816fbf78f504d30f67a662286a65ca46b13413f6c8e44c80f46"
+}

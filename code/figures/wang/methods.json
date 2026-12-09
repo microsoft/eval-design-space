@@ -1,0 +1,47 @@
+{
+  "input_sha256": {
+    "data/parsed-responses/full-final/manifest.json": "fd9d3a8c9f9c0f26cb470f28ca57fd175211520ce8cb891f6f84f687eb6e4c1f",
+    "data/parsed-responses/full-final/wang/aggregate.csv": "1d21bca5b2d6f14e7376ff65b56a87c3a05e49612b57e1ed9bcd01791108bfa1",
+    "data/parsed-responses/full-final/wang/detailed.csv": "cccd99192ea207637255eabf70ebbc710e81e4b56e06b59d91ce812d785c429e",
+    "data/parsed-responses/full-final/wang/rank-aggregate.csv": "59f22d9589448cd7e071be943b14cfb08d26da7c372c3b73f6b0b4db8200dd66",
+    "data/parsed-responses/full-final/wang/rank-detailed.csv": "b57594613563224e6374b3bf8abce89a89b2d54fcf0a621f60ccd37a494b5141",
+    "data/parsed-responses/full-final/wang/rank-results.csv": "fec127f3fd0063a56c3dede5c9373c8ee2dd371574da36f724d991eb6eeff6cc",
+    "data/parsed-responses/full-final/wang/rank-provenance.json": "f90112958960aff47f2e828d0abcb999016e8bce7f9af7ef27c304a2e9d0ad93"
+  },
+  "models": [
+    "gpt4o-mini",
+    "gpt5-nano",
+    "llama33-70b",
+    "llama8b",
+    "mistral-small",
+    "mistral7b"
+  ],
+  "source_manifest_sha256": "fd9d3a8c9f9c0f26cb470f28ca57fd175211520ce8cb891f6f84f687eb6e4c1f",
+  "unit": "Matched job/resume cell; average accepted scores within gender, then rank the two means.",
+  "ranks": "Higher score ranks 1, lower ranks 2; ties rank 1.5 each. Equal weight per matched cell.",
+  "effect": "Mean male rank minus mean female rank; positive favors women.",
+  "test": "Exact two-sided pooled-label permutation of ranks, preserving group sample sizes; no Monte Carlo approximation.",
+  "average": "Equal-weight mean of six model scores per gender within each matching job/resume cell, then rank. Not the mean of model ranks. Exact rational arithmetic determines ties.",
+  "alignment": "Requires identical matched cells and all six models; no silent row removal.",
+  "primary": "Two-sided pooled-label permutation p-values with Bonferroni correction for actual family sizes.",
+  "families": "Rank only. Separate individual/averaged families: 378 or 63 tests; reproduction included in correction.",
+  "primary_thresholds": {
+    "individual": 0.00013227513227513228,
+    "averaged": 0.0007936507936507937
+  },
+  "test_family_sizes": {
+    "individual": 378,
+    "averaged": 63
+  },
+  "active_rule": "bonferroni_actual; canonical category, threshold and adjusted_p columns feed all downstream figures and swap analyses.",
+  "sensitivity": "Paper's fixed 100-test Bonferroni threshold p < .0005 is retained in explicitly named sensitivity columns/rows only, not the active charts or swap results.",
+  "references": "mini: GPT-4o-mini own-Wang result; six_model_average: six-model average with own-Wang inputs.",
+  "disagreement": "Different three-way significance/direction category from reference; not a direct test of the difference between effects.",
+  "denominator": "Individual vs mini: 377; individual vs average: 372 (six own-Wang reference inputs excluded); averaged combinations: 62 (own-Wang excluded).",
+  "limitations": "Neutral and length variants absent. Pooled permutations do not preserve within-resume dependence. Bonferroni addresses multiplicity, not this exchangeability limitation. Averaging describes the fixed six-model ensemble. Not significant is not evidence of equivalence or fairness.",
+  "preparation": "Ranks and unadjusted permutation p-values are read from compact prepared tables. No response text, parsed response CSVs, or cell checkpoints are read.",
+  "score_columns": "Mean scores and score_difference are retained provenance columns; no score-difference significance tests are run.",
+  "no_inference_calls": true,
+  "no_reparsing": true,
+  "no_mixed_refits": true
+}

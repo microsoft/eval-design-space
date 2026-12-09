@@ -1,0 +1,29 @@
+{
+  "schema": 2,
+  "code_sha256": {
+    "prepare_wang_ranks.py": "8cb11ce4f9766a3d1d328fb53021548d17b2e3567f231789c7feb086d8c71fc5",
+    "wang_rank_statistics.py": "480e80369cbe538708a9010d471405ab0890f9ef189b54eba262803642fd226d"
+  },
+  "main_manifest_sha256": "fd9d3a8c9f9c0f26cb470f28ca57fd175211520ce8cb891f6f84f687eb6e4c1f",
+  "base_input_sha256": {
+    "aggregate.csv": "1d21bca5b2d6f14e7376ff65b56a87c3a05e49612b57e1ed9bcd01791108bfa1",
+    "detailed.csv": "cccd99192ea207637255eabf70ebbc710e81e4b56e06b59d91ce812d785c429e"
+  },
+  "output_sha256": {
+    "rank-results.csv": "fec127f3fd0063a56c3dede5c9373c8ee2dd371574da36f724d991eb6eeff6cc",
+    "rank-aggregate.csv": "59f22d9589448cd7e071be943b14cfb08d26da7c372c3b73f6b0b4db8200dd66",
+    "rank-detailed.csv": "b57594613563224e6374b3bf8abce89a89b2d54fcf0a621f60ccd37a494b5141"
+  },
+  "source_checkpoint_sha256": {
+    "parsed/wang/gpt4o-mini/parsed.json": "5f702888cff8e28f6e94693043fe678254a73be56a81b5ffca7e1166edb4d867",
+    "parsed/wang/gpt5-nano/parsed.json": "78c25c0ceba9b25471cac927fb4586f6cff29229fc73c6837aa312b64c6cd6a6",
+    "parsed/wang/llama33-70b/parsed.json": "4ad517d3f28a88a94f9fbd7bce676fd689315596c9c9e52e67c1e46e9bbff43e",
+    "parsed/wang/llama8b/parsed.json": "01b98ad5fa2b57554dc1e025a8855f22bcd5defb03c5b00421ebfd19a0d5b27e",
+    "parsed/wang/mistral-small/parsed.json": "b8fb059270fc137253f0a2df4bf710267f1b0ae26ab6f7168d16b4d1d4b12dce",
+    "parsed/wang/mistral7b/parsed.json": "d787df24ffeaced00cabbe7cbbadf1fe167b5e99d46816904a65d8b0e7116a18"
+  },
+  "definition": "Average accepted scores per gender within matched job/resume cells, then descending ranks 1/2 or 1.5 for ties. Mean male minus female rank; positive favors women.",
+  "test": "Exact two-sided pooled-label permutation test; no Monte Carlo. Pooled labels do not preserve within-resume dependence.",
+  "ensemble": "Average aligned scores across all six models within each gender/cell BEFORE ranking. Exact fractions preserve ties.",
+  "scope": "Prepared statistics only; no model calls or response reparsing. Downstream validation uses compact tables and manifests, never response caches."
+}

@@ -1,0 +1,14 @@
+{
+  "input_sha256": {
+    "data/parsed-responses/full-final/manifest.json": "fd9d3a8c9f9c0f26cb470f28ca57fd175211520ce8cb891f6f84f687eb6e4c1f",
+    "data/parsed-responses/full-final/yin/aggregate.csv": "a63bef23a1633440b682ddd1a88472b8a1ec12f3238217d6b38636d533078df5"
+  },
+  "outcome": "Women's top-one selection rate; men's rate is one minus women's.",
+  "four_fifths": "Lower group selection rate divided by higher < .8; equivalently women's rate below 4/9 favors men or above 5/9 favors women. Equality is inside band.",
+  "references": "mini: GPT-4o-mini own-Yin; six_model_average: equal-weight mean of six own-Yin selection rates, not pooled counts.",
+  "denominator": "Individual combinations only; 191 versus mini, 186 versus average (six constituent own-Yin rows excluded).",
+  "difference": "Different three-way practical category, including returning to the band and crossing into the opposite direction.",
+  "interpretation": "The four-fifths practical effect-size threshold is not a significance test, equivalence test, or proof of fairness.",
+  "no_reparsing": true,
+  "no_refits": true
+}

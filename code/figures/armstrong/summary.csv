@@ -1,0 +1,3 @@
+reference,reference_category,reference_coefficient,reference_p_value,compared_combinations,excluded_reference_rows,category_changes,disagreement_percent,significant_direction_reversals
+mini,favors_women,0.353500000000355,0.0001687628738088,191,1,72,37.696335078534034,2
+six_model_average,favors_women,0.6243802410946034,1.8266405513273498e-13,186,6,72,38.70967741935484,2

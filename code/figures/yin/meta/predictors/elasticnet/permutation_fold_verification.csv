@@ -1,0 +1,6 @@
+framework,predictor,fold,n_train,n_test,n_design_columns,inner_splits,estimator_seed,baseline_rmse,baseline_r2,original_model_rmse,original_model_r2,inner_cv_best_rmse,max_prediction_error,selected_params
+yin,elasticnet_interactions,1,153,39,88,3,1,0.013084710006099188,0.8378584568516314,0.013084710006099188,0.8378584568516314,0.016951753340611487,0.0,"{""model__alpha"": 0.001, ""model__l1_ratio"": 0.5}"
+yin,elasticnet_interactions,2,153,39,88,3,2,0.01529562819809565,0.6981681110283255,0.015295627538703166,0.6981681370521896,0.017913316918584762,0.0,"{""model__alpha"": 0.001, ""model__l1_ratio"": 0.1}"
+yin,elasticnet_interactions,3,154,38,88,3,3,0.011337654353138642,0.8232810133009408,0.011337815340351309,0.8232759946792418,0.017276516069545004,0.0,"{""model__alpha"": 0.001, ""model__l1_ratio"": 0.5}"
+yin,elasticnet_interactions,4,154,38,88,3,4,0.016980939152020307,0.62095369092628,0.016980939152020307,0.62095369092628,0.018282025130429855,0.0,"{""model__alpha"": 0.001, ""model__l1_ratio"": 0.9}"
+yin,elasticnet_interactions,5,154,38,88,3,5,0.018246712576151188,0.806235273267655,0.015806958896289088,0.8545873778168559,0.018103519082170616,0.0,"{""model__alpha"": 0.001, ""model__l1_ratio"": 0.5}"

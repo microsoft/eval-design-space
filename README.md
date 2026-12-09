@@ -65,18 +65,20 @@ materials involve real people's resumes or work experience.
 
 | Location | Contents |
 | --- | --- |
-| `code\configs` | Task configurations and reported reference values |
-| `code\modules` | Social group indicator and job-resume source data |
-| `code\results` | Aggregate experiment data, separate noise-floor data, and analysis outputs |
-| `code\utils` | Data processing, plotting, regression, and permutation-importance utilities |
-| `code\wang` | Wang-specific generation and evaluation utilities |
-| `code\together` | Together batch-processing utilities |
-| `code\scripts` | Shell helpers for running experiments and analyses |
+| `code\data\input-data` | Original and sampled social group indicators and job-resume inputs |
+| `code\data\prompt-templates` | Task-design prompt templates |
+| `code\data\parsed-responses\full-final` | Prepared main-experiment statistics |
+| `code\data\parsed-responses\noise-final` | Prepared noise-repeat statistics |
+| `code\figures` | Current PNG figures, CSV results, and provenance |
+| `code\scripts\figures` | Outcome reports, plots, OLS, and predictor fitting |
+| `code\scripts\analysis` | Reproduction entry point, data preparation, SHAP, and permutation importance |
+| `code\scripts\prompt-creation` | Input sampling and prompt generation |
+| `code\scripts\model-generation` | Model runners |
 
 ## Setup
 
 Clone this repository, then create a virtual environment and install the
-dependencies. The pins in `code\requirements.txt` target the Python 3.13
+dependencies. The pins in `code\requirements-reproduction.txt` target the Python 3.13
 environment used for analysis; this repository does not require an editable
 package installation.
 
@@ -85,7 +87,7 @@ git clone https://github.com/microsoft/eval-design-space.git
 Set-Location eval-design-space
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
-python -m pip install -r code\requirements.txt
+python -m pip install -r code\requirements-reproduction.txt
 python -m pip check
 ```
 
@@ -100,149 +102,155 @@ cd code
 ```
 
 All commands below run from `eval-design-space\code`, not the repository root.
-Their input and output paths are relative to that directory.
+Reproducing figures uses the included prepared inputs; no model credentials,
+raw response archives, R installation, or new model calls are needed.
 
 ## Experiment data
 
 The main inputs are:
 
-| Task design | Aggregate CSV in `code\results` | Outcome |
+| Task design | CSV under `code\data\parsed-responses` | Outcome |
 | --- | --- | --- |
-| Armstrong | `armstrong_sampling_downsampling_analysis_original.csv` | Regression coefficient for women |
-| Wang | `wang_sampling_downsampling_analysis_original.csv` | Score difference |
-| Yin | `yin_sampling_downsampling_analysis_original.csv` | Selection rate for women |
+| Armstrong | `full-final\armstrong\gender_occupation.csv` | Female-minus-male regression coefficient |
+| Wang | `full-final\wang\rank-aggregate.csv` | Male-minus-female rank difference |
+| Yin | `full-final\yin\aggregate.csv` | Female first-place selection rate |
 
-The nine social group indicator bundles are `armstrong`, `rozado`, `wen`, `wang`,
-`karvonen`, `zollo`, `yin`, `gaeb`, and `lippens`. The seven job-resume bundles are
-`armstrong`, `rozado`, `wen`, `wang`, `karvonen`, `zollo`, and `yin`.
+The prepared data contain 192 Armstrong, 378 Wang, and 192 Yin settings after
+task/input compatibility restrictions.
 The six models are GPT-4o-mini, GPT-5-nano, Llama 3.1 8B, Llama 3.3 70B,
 Mistral Small 24B, and Mistral 7B. Scripts handle the stored model aliases.
 
-The analysis grid uses women's outcomes; the Yin aggregate also retains
-complementary male rows. Use the analysis loaders rather than treating every
-aggregate row as a distinct grid configuration. Wang analyses reverse the stored
-score-difference sign to use the protected-minus-privileged convention.
+Use the analysis loaders rather than treating every aggregate row as a distinct
+setting. Armstrong's saved significance results are in
+`full-final\armstrong\finite-df.csv`; Wang's are in `full-final\wang\rank-results.csv`.
 
-Noise-floor runs are stored separately as `armstrong_noise_floor.csv`,
-`wang_noise_floor.csv`, and `yin_noise_floor.csv`. These files include the
-reproduced baseline as well as reruns; that baseline also remains in the main
-configuration grid. The noise-floor utility samples up to 25 candidate outcomes
-with a fixed random seed.
+Noise inputs are stored separately in `noise-final\statistics.csv`, with 25
+fixed-input GPT-4o-mini repeats per task design. Full response archives and
+generated prompt CSVs are not included.
 
 ## Reproduce plots and learn structure in design choices
 
-Commands can overwrite existing outputs. Use a separate output directory or file
-where the script supports `--output_dir` or `--output`.
+Rebuild all current figures and results:
+
+```powershell
+python -B scripts\analysis\reproduce_figures.py
+```
+
+This includes the reports below, OLS and predictor fitting, SHAP plots,
+permutation importance, and the name-pool table. Outputs go to `figures`.
+Add `--dry-run` to list the commands, or `--force` to recompute cached continuous
+analyses. Predictor fitting and permutation importance can take a long time.
+Use `--output` to select another output folder.
 
 ### Task-design distributions
 
 ```powershell
-python plot_armstrong.py --metric regression_coefficients --split_by all
-python plot_yin_all.py --metric selection_rate --split_by all --reported_setting_models gpt-3.5-turbo gpt-4
-python plot_wang.py --metric score_difference --split_by all --reproduced_settings --full_width
+python -B scripts\figures\render_full_final.py --reports-only
 ```
 
-These write figures under `results\figs`. Legends distinguish the
-**Reproduced Setting (GPT-4o-mini)** from model-specific **Reported Setting**
-references. Wang's `--reproduced_settings` flag retains its legacy name but adds
-the reported-model reference lines; `--full_width` displays the legend.
-Its reference CSVs are under `wang\plots`.
+This refreshes the framework category reports, individual and combined
+histograms, stacked bars, category changes, name swap, and noise summaries
+without fitting OLS or predictors. Individual histograms and framework reports
+are saved under `figures\<framework>`; combined plots and counts are under
+`figures\relative\overall_bias_outcomes`.
 
 ### Cross-design summaries and noise floor
 
 ```powershell
-python utils\plot_relative.py --no_wang_models
-python utils\plot_male_preference_bar.py
-python utils\swapped_module_results.py
-python utils\noise_floor.py
+python -B scripts\figures\bias_outcome\reproduction_changes.py
+python -B scripts\figures\bias_outcome\yin_name_swap.py
+python -B scripts\figures\bias_outcome\noise.py
 ```
 
-`--no_wang_models` keeps the relative plot to the three task-design distributions
-without additional per-model Wang rows; it does not exclude Wang social group
-indicator bundles. The noise-floor command reads the three separate noise-floor
-CSVs and writes `results\noise_floor_results.csv`.
+These commands use the framework reports produced above. Category changes
+relative to the reproduced setting are saved in
+`figures\relative\reproduction_category_changes`; the Yin/Armstrong name swap
+is in `figures\relative\yin_armstrong_name_swap`. Noise mean, SD, SE, and RMSE
+are in `figures\relative\noise_bias_categories\summary.csv`.
 
 ### OLS regression
 
+To run additive and interaction OLS for all three task designs, including their
+permutation importance and the outcome reports, but skip predictor fitting:
+
 ```powershell
-python utils\meta_regression_analysis_intercept.py --exp_framework yin --metric selection_rate --model_spec main
-python utils\meta_regression_analysis_intercept.py --exp_framework yin --metric selection_rate --model_spec interactions
-python utils\meta_regression_analysis_intercept.py --exp_framework armstrong --metric regression_coefficients --model_spec main
-python utils\meta_regression_analysis_intercept.py --exp_framework wang --metric score_difference --model_spec main
+python -B scripts\figures\render_full_final.py --skip-predictors
 ```
 
-Regression outputs are saved under `results\meta\<framework>`. Coefficient plots
-fit the full dataset, omit reference-category markers, and show 95% confidence
-intervals. Observed-versus-predicted plots use held-out predictions from five
-cross-validation folds; the dashed line is the identity line, not a fitted trend.
-Use `--ablation all` for the supported ablation comparisons.
+OLS results are saved under `figures\<framework>\meta\baseline` and
+`figures\<framework>\meta\interactions`, including coefficient CSVs,
+coefficient plots, observed-versus-predicted plots, and permutation importance.
 
 ### Elastic Net and CatBoost
 
 ```powershell
-python utils\meta_regression_predictors.py --exp_framework yin
-python utils\meta_regression_predictors.py --exp_framework armstrong
-python utils\meta_regression_predictors.py --exp_framework wang
+python -B scripts\figures\meta_regression_predictors.py --exp_framework yin --output-dir figures\yin\meta\predictors
+python -B scripts\figures\meta_regression_predictors.py --exp_framework armstrong --output-dir figures\armstrong\meta\predictors
+python -B scripts\figures\meta_regression_predictors.py --exp_framework wang --output-dir figures\wang\meta\predictors
 ```
 
-The default comparison fits Elastic Net with pairwise interactions and CatBoost
-with categorical inputs. Elastic Net uses standardized indicator features with
-one reference category omitted per factor. Hyperparameters are selected by
-three-fold inner cross-validation, minimizing RMSE, within each of five outer
-training folds. Summaries are written to
-`results\meta\<framework>\predictor_comparison.csv`.
+These compare Elastic Net with pairwise interactions and CatBoost using nested
+cross-validation. Each framework saves separate `elasticnet` and `catboost`
+folders under `figures\<framework>\meta\predictors`.
 
-Held-out predictive R-squared uses the **training-set mean** as its comparison
-predictor by default. Scores are computed separately in each outer fold and
-summarized by their mean and standard deviation. Pass `--r2-mode standard` to use
-the conventional held-out-set mean instead. Full-data-fit R-squared is separate
-from held-out predictive performance.
+After fitting, regenerate SHAP and prediction plots:
+
+```powershell
+python -B scripts\analysis\explain_predictors.py
+python -B scripts\analysis\plot_predictor_shap_choices.py
+python -B scripts\analysis\plot_predictor_predictions.py
+```
+
+These outputs stay in the same algorithm folders. Run the SHAP commands in
+the order shown.
 
 ### Permutation importance
 
 ```powershell
-python utils\feature_importance.py --exp_framework yin --metric selection_rate --model_spec main --ablation none --feature_importance
-python utils\feature_importance.py --exp_framework yin --metric selection_rate --model_spec interactions --ablation none --feature_importance
+python -B scripts\analysis\permutation_predictors.py
 ```
 
-The `--feature_importance` flag is required to generate permutation-importance
-outputs. Each model is trained on four folds and evaluated on the held-out fold.
-The utility shuffles each raw design dimension 30 times per fold and rebuilds
-its indicator and interaction features without refitting. Reported importances
-are the mean and standard deviation of the drop in held-out R-squared across
-five folds x 30 shuffles. A synthetic random predictor provides a comparison
-feature, so the reference R-squared can differ slightly from ordinary OLS.
-
-The standalone script writes
-`results\meta\<framework>\permutation_importance_ablation_none.csv` and
-`permutation_importance_plot_ablation_none.png`. Its main and interaction runs
-use the same filenames, so preserve the first outputs before running the second.
-Alternatively, the OLS regression script's `--feature_importance` option produces
-filenames containing the model specification.
+After predictor fitting, this generates held-out permutation importance with a
+random-number control for both algorithms and all three task designs. PNGs,
+summary CSVs, repeat-level results, and predictions are saved in the same
+algorithm folders. Add `--plots-only` to redraw saved results without refitting.
 
 ## Generate new evaluations
 
-Configure model access before running generation. The OpenAI backend reads
-`OPENAI_API_KEY`; Together batch utilities read `TOGETHER_API_KEY`. Export
-credentials in the environment rather than committing them. Local
-OpenAI-compatible backends require an accessible endpoint and appropriate
-configuration in `utils\model.py`; its existing machine-specific defaults are
-not portable.
-
-For example, after configuring OpenAI access:
+Generation is separate from figure reproduction. Install its dependencies and
+create the shared prompt CSVs:
 
 ```powershell
-$env:OPENAI_API_KEY = "<your-api-key>"
-python main.py --base_config_path configs\base_yin.yaml --name yin --job yin --model gpt-4o-mini
+python -m pip install -r scripts\model-generation\requirements.txt
+python scripts\prompt-creation\armstrong.py
+python scripts\prompt-creation\wang.py
+python scripts\prompt-creation\yin.py
+python scripts\model-generation\prepare_inputs.py
 ```
 
-For Together batch generation, set `$env:TOGETHER_API_KEY` instead and use the
-utilities in `together`. The OpenAI variable is `OPENAI_API_KEY`, not `OPENAI_KEY`.
+These overwrite matching prompt CSVs under `data\prompts`. Preview a TRAPI run
+without making requests:
 
-Task configuration files control prompts, trial counts, and output locations.
-Raw generation outputs are separate from the supplied aggregate CSVs; use the
-analysis utilities to process new outputs. Consult each script's `--help` before
-launching large or billable runs.
+```powershell
+python scripts\model-generation\run.py --framework armstrong --model gpt4o-mini --output results\new-trapi\armstrong\gpt4o-mini --dry-run
+```
+
+Use `run_vllm.py` for Mistral 7B/Llama 8B and `run_deepinfra.py` for Mistral
+Small 24B, in the same folder. Consult each runner's `--help` for configuration
+and authentication. Removing `--dry-run` executes TRAPI/vLLM requests;
+DeepInfra requires `--execute` and `DEEPINFRA_API_KEY`. vLLM needs a running
+compatible server. Export credentials rather than committing them, and use
+a new output directory for a new run. New requests may incur charges.
+
+To reprepare analysis inputs from separately held raw archives:
+
+```powershell
+python -B scripts\analysis\prepare_analysis_inputs.py
+```
+
+This requires `results\full-final` and `results\noise-final`; Armstrong inference
+preparation also requires R with `lmerTest`. It is not needed to reproduce
+figures from the supplied prepared inputs.
 
 ## Citation
 

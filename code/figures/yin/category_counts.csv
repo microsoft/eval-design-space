@@ -1,0 +1,7 @@
+reference,reference_category,outcome_category,count,compared_combinations,percent,differs_from_reference
+mini,favors_women,favors_women,37,191,19.3717277486911,False
+mini,favors_women,within_band,154,191,80.6282722513089,True
+mini,favors_women,favors_men,0,191,0.0,True
+six_model_average,favors_women,favors_women,35,186,18.817204301075268,False
+six_model_average,favors_women,within_band,151,186,81.18279569892474,True
+six_model_average,favors_women,favors_men,0,186,0.0,True

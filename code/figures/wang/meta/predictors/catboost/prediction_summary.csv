@@ -1,0 +1,2 @@
+framework,predictor,n_observations,n_splits,r2_mode,mean_cv_r2,std_cv_r2,mean_cv_rmse,std_cv_rmse,pooled_oof_rmse
+wang,catboost_main,378,5,modified,0.602193832836293,0.1209185904830436,0.07943226266996443,0.018712135810378415,0.08151899826431155

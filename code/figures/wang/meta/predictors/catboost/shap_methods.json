@@ -1,0 +1,50 @@
+{
+  "framework": "wang",
+  "predictor": "catboost_main",
+  "explanation": "Exact grouped interventional SHAP (Shapley values); all eight coalitions of the three raw modules, not independent dummy-column SHAP.",
+  "modules": [
+    "name",
+    "job",
+    "model"
+  ],
+  "predictors": [
+    "elasticnet_interactions",
+    "catboost_main"
+  ],
+  "population": "All saved combination-level observations, each explained once by its held-out outer-fold model.",
+  "reconstruction": "Refit the saved outer-fold hyperparameters with the original split and estimator seeds, without retuning. Require agreement with every saved fold RMSE and R-squared.",
+  "background": "All outer-training rows, equally weighted. For each coalition, hold included modules at the test row and replace all missing modules jointly with each training row.",
+  "base_value": "Mean training-background prediction of that fold's fitted model; not the reproduced evaluation or necessarily the target training mean.",
+  "interactions": "Assign interactions among the three modules through the Shapley coalition weights; keep all dummies and pairwise columns within the fitted prediction function.",
+  "importance": "Mean absolute held-out SHAP value, pooling observations rather than fold means.",
+  "signed_values": "Positive raises the predicted female-favoring continuous outcome relative to the fold background. Not a significance or four-fifths classification.",
+  "units": "CSV values use native targets. Plots multiply Yin by 100 for selection-rate percentage points; Wang uses rank differences and Armstrong hiring-score contrast points.",
+  "interpretation": "Predictive attributions, not causal effects. Correlated modules and unobserved hybrid combinations can affect interventional explanations. Magnitudes use different units across task designs.",
+  "dependencies": "No additional SHAP package: exhaustive Shapley enumeration for three categorical modules.",
+  "input_sha256": {
+    "data/parsed-responses/full-final/wang/rank-aggregate.csv": "59f22d9589448cd7e071be943b14cfb08d26da7c372c3b73f6b0b4db8200dd66",
+    "figures/wang/meta/predictors/catboost/predictor_result.csv": "8be0803d8f6514551792c96ce87d2f6c136e02d4a7afb8271f2a810d163e7f3a"
+  },
+  "artifact_sha256": {
+    "shap_values.csv": "fe00ca29291c93c40b97d9d86b978a42491d8a1ce4c36a32392781fe7252b3cc",
+    "shap_fold_verification.csv": "f07ca8f272d3740cd80b80912c1d1fc62e8ce793b3a6a04f3ee3ec38a2df0617",
+    "shap_importance.csv": "1d887d63c696afa23784d3f11dd7c586047cc5b3856e2d67ee3aa7fa72ae934f",
+    "shap_by_choice.csv": "f00338121e93d803326e0ac23190ef27268c858c03347757c6c8f997ffd4c611"
+  },
+  "code_sha256": {
+    "scripts/analysis/explain_predictors.py": "2f288756c35950ffb0a0a7d04b098c6e46ffe6da792965a669109e9d4b31aec1",
+    "scripts/figures/meta_regression_predictors.py": "c29685bebd3375879a213e85b1abe5dcd1324d1169c8a9dcfa46ddb8dc52e9fd",
+    "scripts/figures/figure_data.py": "55a5579b42da5155cb4264f90ed261b7b05791070c669735fbad482f24481a51",
+    "scripts/figures/utils/analysis_filters.py": "4207edc8d8d7981bc7a7a6ca0b53b28e6ed4d82425670fb33e41380de8f28f9b",
+    "scripts/figures/utils/meta_regression_predictors.py": "a727fd05576affe26da36bd9e293bae9d95fc607c58fef0dab25815a342a735e",
+    "scripts/figures/utils/yin_analysis.py": "c46191c5d2be7196c1bc495e82da25ba20ee93184212022dca7bf5afc0e65b5f",
+    "scripts/figures/utils/predictor_outputs.py": "34f45539823ac2500629943c816426d5bf2711be6c76d61d0eb8b6613e94807a"
+  },
+  "environment": {
+    "numpy": "2.4.2",
+    "pandas": "3.0.0",
+    "scikit-learn": "1.8.0",
+    "catboost": "1.2.8",
+    "matplotlib": "3.10.8"
+  }
+}

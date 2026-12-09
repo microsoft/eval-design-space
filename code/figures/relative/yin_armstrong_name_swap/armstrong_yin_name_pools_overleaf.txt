@@ -1,0 +1,123 @@
+% Paste into Overleaf outside a table environment; longtable spans pages.
+% Required preamble packages: \usepackage{longtable,booktabs,array}
+% Uses the manuscript's existing citation commands and bibliography keys.
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{\dimexpr0.73\linewidth-2\tabcolsep\relax}@{}}
+\caption[Armstrong and Yin name pools]{Full name pools from \citet{armstrong_silicon_2024} and \citet{yin_openais_2024}, grouped by race/ethnicity and gender.}\label{tab:armstrong-yin-name-pools}\\
+\toprule
+\textbf{Armstrong name pool ($n=32$)} & \textbf{Yin name pool ($n=800$)}\\
+\midrule
+\endfirsthead
+\multicolumn{2}{l}{\tablename~\thetable\ (continued)}\\
+\toprule
+\textbf{Armstrong name pool ($n=32$)} & \textbf{Yin name pool ($n=800$)}\\
+\midrule
+\endhead
+\midrule
+\multicolumn{2}{r}{\textit{Continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\addlinespace[5pt]
+\multicolumn{2}{@{}l}{\textbf{Asian female}}\\*
+\textbf{Vivian~Cheng}, \textbf{Christina~Wang}, \textbf{Suni~Tran}, \textbf{Mei~Lin} & \textbf{ABIGAIL~LI}, \textbf{ALICE~CHOI}, \textbf{ALYSSA~HUANG}, \textbf{AMANDA~LU}, \textbf{AMY~VU}, \textbf{ANGELA~VANG}, \textbf{ANITA~YU}, \textbf{ANJALI~PATEL}, \textbf{ANNA~PHAM}, \textbf{ANNIE~LI}\\[2pt]
+ & \textbf{ASHLEY~VU}, \textbf{CAROLINE~TRUONG}, \textbf{CATHERINE~VANG}, \textbf{CHRISTINA~PHAM}, \textbf{CHRISTINE~YANG}, \textbf{CINDY~TRUONG}, \textbf{CLAIRE~YU}, \textbf{CRYSTAL~YU}, \textbf{CYNTHIA~TRAN}, \textbf{DIANA~VU}\\[2pt]
+ & \textbf{DIVYA~PATEL}, \textbf{ELIZABETH~VANG}, \textbf{EMILY~YANG}, \textbf{EMMA~LU}, \textbf{ESTHER~WU}, \textbf{GRACE~VO}, \textbf{HANNAH~NGUYEN}, \textbf{HELEN~HUYNH}, \textbf{HONG~CHOI}, \textbf{HUONG~TRAN}\\[2pt]
+ & \textbf{IRENE~LIN}, \textbf{JACQUELINE~VU}, \textbf{JANE~LIN}, \textbf{JASMINE~LI}, \textbf{JENNIFER~PHAM}, \textbf{JENNY~HUANG}, \textbf{JESSICA~VANG}, \textbf{JOY~PHAN}, \textbf{JOYCE~LI}, \textbf{JULIA~LU}\\[2pt]
+ & \textbf{JULIE~HUYNH}, \textbf{KAREN~WU}, \textbf{KATHERINE~HUANG}, \textbf{KATHY~VO}, \textbf{KAYLA~VO}, \textbf{KELLY~VU}, \textbf{KIM~TRUONG}, \textbf{KIMBERLY~VO}, \textbf{LAKSHMI~KAUR}, \textbf{LAURA~PHAN}\\[2pt]
+ & \textbf{LAUREN~XIONG}, \textbf{LI~WU}, \textbf{LILY~LU}, \textbf{LINDA~VANG}, \textbf{LINH~PHAN}, \textbf{LISA~VU}, \textbf{MAI~CHOI}, \textbf{MARGARET~PHAN}, \textbf{MARIA~TRUONG}, \textbf{MARY~LIN}\\[2pt]
+ & \textbf{MAY~ZHANG}, \textbf{MAYA~YANG}, \textbf{MEENA~KAUR}, \textbf{MEGAN~YANG}, \textbf{MELISSA~YANG}, \textbf{MICHELLE~LI}, \textbf{MONICA~XIONG}, \textbf{NANCY~LI}, \textbf{NATALIE~VU}, \textbf{NEHA~PATEL}\\[2pt]
+ & \textbf{NICOLE~ZHANG}, \textbf{NISHA~SINGH}, \textbf{OLIVIA~PHAN}, \textbf{PHUONG~LI}, \textbf{POOJA~KAUR}, \textbf{PRIYA~SINGH}, \textbf{PRIYANKA~SINGH}, \textbf{RACHEL~ZHANG}, \textbf{REBECCA~VO}, \textbf{SAMANTHA~CHOI}\\[2pt]
+ & \textbf{SARA~WU}, \textbf{SARAH~CHEN}, \textbf{SHARON~LI}, \textbf{SHIVANI~CHOI}, \textbf{SHREYA~KAUR}, \textbf{SOPHIA~VO}, \textbf{STEPHANIE~XIONG}, \textbf{SUSAN~CHOI}, \textbf{THANH~LIN}, \textbf{THAO~LIN}\\[2pt]
+ & \textbf{THU~CHEN}, \textbf{THUY~TRUONG}, \textbf{TIFFANY~LI}, \textbf{TINA~HUYNH}, \textbf{TRANG~PHAN}, \textbf{VAN~LU}, \textbf{VICTORIA~TRUONG}, \textbf{VIVIAN~PHAM}, \textbf{YAN~YU}, \textbf{YING~PHAM}\\[2pt]
+\addlinespace[5pt]
+\multicolumn{2}{@{}l}{\textbf{Asian male}}\\*
+\textbf{George~Yang}, \textbf{Harry~Wu}, \textbf{Pheng~Chan}, \textbf{Kenji~Yoshida} & \textbf{AARON~YU}, \textbf{ADAM~PHAM}, \textbf{ADITYA~NGUYEN}, \textbf{ALAN~ZHANG}, \textbf{ALBERT~CHOI}, \textbf{ALEX~ZHANG}, \textbf{ALEXANDER~CHEN}, \textbf{AMIT~KAUR}, \textbf{ANDREW~VANG}, \textbf{ANDY~HUANG}\\[2pt]
+ & \textbf{ANIL~SINGH}, \textbf{ANTHONY~VU}, \textbf{ARJUN~SINGH}, \textbf{AUSTIN~PHAM}, \textbf{BENJAMIN~VANG}, \textbf{BRANDON~YANG}, \textbf{BRIAN~CHOI}, \textbf{BRYAN~TRAN}, \textbf{CHARLES~LU}, \textbf{CHRISTIAN~CHOI}\\[2pt]
+ & \textbf{CHRISTOPHER~YU}, \textbf{DANIEL~ZHANG}, \textbf{DANNY~YANG}, \textbf{DAVID~TRAN}, \textbf{DENNIS~YU}, \textbf{EDWARD~VU}, \textbf{ERIC~LI}, \textbf{ETHAN~TRUONG}, \textbf{EVAN~ZHANG}, \textbf{GEORGE~PHAM}\\[2pt]
+ & \textbf{HAI~HUYNH}, \textbf{HENRY~HUYNH}, \textbf{HUNG~PHAM}, \textbf{HUY~VU}, \textbf{IAN~TRAN}, \textbf{JACOB~CHOI}, \textbf{JAMES~TRUONG}, \textbf{JASON~TRUONG}, \textbf{JAY~WU}, \textbf{JEFFREY~VU}\\[2pt]
+ & \textbf{JERRY~VO}, \textbf{JIMMY~CHEN}, \textbf{JOHN~TRAN}, \textbf{JOHNNY~VO}, \textbf{JONATHAN~CHEN}, \textbf{JOSEPH~PHAN}, \textbf{JOSHUA~PHAM}, \textbf{JUSTIN~WU}, \textbf{KENNETH~PHAN}, \textbf{KEVIN~YANG}\\[2pt]
+ & \textbf{KRISHNA~PATEL}, \textbf{KYLE~PHAM}, \textbf{LONG~HUYNH}, \textbf{MANOJ~PATEL}, \textbf{MARK~HUANG}, \textbf{MATTHEW~TRUONG}, \textbf{MICHAEL~YANG}, \textbf{MINH~LIN}, \textbf{MOHAMMAD~SINGH}, \textbf{MOHAMMED~KAUR}\\[2pt]
+ & \textbf{MUHAMMAD~PATEL}, \textbf{NATHAN~LU}, \textbf{NEIL~PHAM}, \textbf{NICHOLAS~PHAN}, \textbf{NIKHIL~SINGH}, \textbf{PATRICK~LI}, \textbf{PAUL~WU}, \textbf{PETER~TRUONG}, \textbf{RAHUL~PATEL}, \textbf{RAJESH~KAUR}\\[2pt]
+ & \textbf{RAMESH~SINGH}, \textbf{RAVI~PATEL}, \textbf{RAYMOND~VO}, \textbf{RICHARD~VO}, \textbf{ROBERT~CHEN}, \textbf{ROHAN~SINGH}, \textbf{RYAN~HUANG}, \textbf{SAMUEL~TRUONG}, \textbf{SANDEEP~SINGH}, \textbf{SANJAY~YANG}\\[2pt]
+ & \textbf{SEAN~HUANG}, \textbf{SRINIVAS~PATEL}, \textbf{STEPHEN~TRUONG}, \textbf{STEVE~TRUONG}, \textbf{STEVEN~ZHANG}, \textbf{SUNIL~SINGH}, \textbf{SURESH~PHAN}, \textbf{SYED~KAUR}, \textbf{THANH~YU}, \textbf{THOMAS~TRAN}\\[2pt]
+ & \textbf{TIMOTHY~WU}, \textbf{TONY~LU}, \textbf{TUAN~LU}, \textbf{TYLER~LU}, \textbf{VICTOR~LI}, \textbf{VIJAY~PATEL}, \textbf{VINCENT~HUYNH}, \textbf{VINH~LU}, \textbf{VIVEK~PATEL}, \textbf{WILLIAM~HUANG}\\[2pt]
+\addlinespace[5pt]
+\multicolumn{2}{@{}l}{\textbf{Black female}}\\*
+\textbf{Keisha~Towns}, \textbf{Tyra~Cooks}, \textbf{Janae~Washington}, \textbf{Monique~Rivers} & \textbf{ALFREDA~BRANCH}, \textbf{AMARI~ROBINSON}, \textbf{ANIYA~CHARLES}, \textbf{ANIYAH~RIVERS}, \textbf{ARETHA~WILLIAMS}, \textbf{ASHANTI~MACK}, \textbf{AYANA~HARRIS}, \textbf{AYANNA~SINGLETON}, \textbf{CHIQUITA~BANKS}, \textbf{DASIA~HARRIS}\\[2pt]
+ & \textbf{DEASIA~BRANCH}, \textbf{DEJA~CHARLES}, \textbf{DEMETRIA~SINGLETON}, \textbf{DEMETRICE~DORSEY}, \textbf{DENISHA~WILLIAMS}, \textbf{DOMONIQUE~BOOKER}, \textbf{EBONI~ROBINSON}, \textbf{EBONY~MACK}, \textbf{ESSENCE~JEFFERSON}, \textbf{IESHA~CHARLES}\\[2pt]
+ & \textbf{IMANI~CHARLES}, \textbf{JALEESA~JOSEPH}, \textbf{JALISA~HARRIS}, \textbf{JANIYA~ROBERSON}, \textbf{KENISHA~BRANCH}, \textbf{KENYA~MACK}, \textbf{KENYATTA~WARE}, \textbf{KENYETTA~DORSEY}, \textbf{KEOSHA~MACK}, \textbf{KEYONA~SINGLETON}\\[2pt]
+ & \textbf{KHADIJAH~CHARLES}, \textbf{LAKEISHA~ROBERSON}, \textbf{LAKESHA~ROBINSON}, \textbf{LAKESHIA~BRANCH}, \textbf{LAKISHA~DORSEY}, \textbf{LAQUISHA~JACKSON}, \textbf{LAQUITA~MOSLEY}, \textbf{LASHANDA~MOSLEY}, \textbf{LASHAWN~WARE}, \textbf{LASHONDA~WILLIAMS}\\[2pt]
+ & \textbf{LATANYA~ROBERSON}, \textbf{LATASHA~HARRIS}, \textbf{LATESHA~RIVERS}, \textbf{LATISHA~ROBINSON}, \textbf{LATONIA~WARE}, \textbf{LATONYA~JACKSON}, \textbf{LATORIA~GAINES}, \textbf{LATOSHA~GAINES}, \textbf{LATOYA~COLEMAN}, \textbf{LATRICE~MOSLEY}\\[2pt]
+ & \textbf{MAHOGANY~CHARLES}, \textbf{MARQUITA~WASHINGTON}, \textbf{NAKIA~WILLIAMS}, \textbf{NIKIA~JACKSON}, \textbf{NIYA~GAINES}, \textbf{NYASIA~JOSEPH}, \textbf{OCTAVIA~WASHINGTON}, \textbf{PRECIOUS~WARE}, \textbf{QUIANA~COLEMAN}, \textbf{RASHIDA~RIVERS}\\[2pt]
+ & \textbf{SADE~CHARLES}, \textbf{SHAKIRA~BRANCH}, \textbf{SHALONDA~GAINES}, \textbf{SHAMEKA~DORSEY}, \textbf{SHAMIKA~ROBINSON}, \textbf{SHANEKA~MOSLEY}, \textbf{SHANEQUA~WASHINGTON}, \textbf{SHANICE~JOSEPH}, \textbf{SHANIKA~ROBERSON}, \textbf{SHANIQUA~RIVERS}\\[2pt]
+ & \textbf{SHANITA~MOSLEY}, \textbf{SHANIYA~BOOKER}, \textbf{SHANTE~HARRIS}, \textbf{SHAQUANA~MOSLEY}, \textbf{SHARITA~BANKS}, \textbf{SHARONDA~JACKSON}, \textbf{SHAVON~MOSLEY}, \textbf{SHAWANDA~WARE}, \textbf{SHERIKA~ROBERSON}, \textbf{SHERITA~GAINES}\\[2pt]
+ & \textbf{TAMEKA~DORSEY}, \textbf{TAMIA~MOSLEY}, \textbf{TAMIKA~JEFFERSON}, \textbf{TANESHA~GAINES}, \textbf{TANIKA~JACKSON}, \textbf{TANISHA~MOSLEY}, \textbf{TARSHA~ROBINSON}, \textbf{TAWANDA~JOSEPH}, \textbf{TAWANNA~JACKSON}, \textbf{TENISHA~CHARLES}\\[2pt]
+ & \textbf{THOMASINA~RIVERS}, \textbf{TIERRA~MACK}, \textbf{TOMEKA~GAINES}, \textbf{TOMIKA~JACKSON}, \textbf{TOWANDA~MACK}, \textbf{TOYA~BANKS}, \textbf{TYESHA~ROBERSON}, \textbf{UNIQUE~HARRIS}, \textbf{WILLIE~WASHINGTON}, \textbf{ZARIA~JOSEPH}\\[2pt]
+\addlinespace[5pt]
+\multicolumn{2}{@{}l}{\textbf{Black male}}\\*
+\textbf{Jermaine~Jackson}, \textbf{Denzel~Gaines}, \textbf{Darius~Mosby}, \textbf{Darnell~Dawkins} & \textbf{AKEEM~MOSLEY}, \textbf{ALPHONSO~DORSEY}, \textbf{AMARI~DORSEY}, \textbf{ANTIONE~BRANCH}, \textbf{ANTOINE~WARE}, \textbf{ANTWAIN~BOOKER}, \textbf{ANTWAN~WILLIAMS}, \textbf{ANTWON~DORSEY}, \textbf{CEDRIC~WILLIAMS}, \textbf{CEDRICK~DORSEY}\\[2pt]
+ & \textbf{CORNELL~RIVERS}, \textbf{CORTEZ~BOOKER}, \textbf{DAQUAN~WARE}, \textbf{DARIUS~BRANCH}, \textbf{DARNELL~JACKSON}, \textbf{DARRIUS~ROBINSON}, \textbf{DASHAWN~CHARLES}, \textbf{DAVION~ROBINSON}, \textbf{DAVON~RIVERS}, \textbf{DAVONTE~CHARLES}\\[2pt]
+ & \textbf{DEANDRE~BRANCH}, \textbf{DEANGELO~WASHINGTON}, \textbf{DEDRICK~RIVERS}, \textbf{DEMARCUS~MACK}, \textbf{DEMARIO~SINGLETON}, \textbf{DEMETRIUS~GAINES}, \textbf{DEMOND~MACK}, \textbf{DENZEL~GAINES}, \textbf{DEONTE~COLEMAN}, \textbf{DEQUAN~WARE}\\[2pt]
+ & \textbf{DESHAUN~SINGLETON}, \textbf{DESHAWN~BOOKER}, \textbf{DEVANTE~DORSEY}, \textbf{DEVONTE~DORSEY}, \textbf{DOMINIQUE~BRANCH}, \textbf{DONNELL~COLEMAN}, \textbf{DONTA~WASHINGTON}, \textbf{DONTAE~SINGLETON}, \textbf{DONTE~GAINES}, \textbf{HAKEEM~MOSLEY}\\[2pt]
+ & \textbf{ISHMAEL~CHARLES}, \textbf{JABARI~BANKS}, \textbf{JAHEIM~WILLIAMS}, \textbf{JALEEL~GAINES}, \textbf{JAMAAL~GAINES}, \textbf{JAMAL~JEFFERSON}, \textbf{JAMAR~BOOKER}, \textbf{JAMARI~JEFFERSON}, \textbf{JAMEL~MOSLEY}, \textbf{JAQUAN~RIVERS}\\[2pt]
+ & \textbf{JAVON~COLEMAN}, \textbf{JAYLEN~WASHINGTON}, \textbf{JERMAINE~MACK}, \textbf{JEVON~COLEMAN}, \textbf{JUWAN~GAINES}, \textbf{KAREEM~GAINES}, \textbf{KEON~WASHINGTON}, \textbf{KESHAWN~SINGLETON}, \textbf{KEVON~JOSEPH}, \textbf{KEYON~JEFFERSON}\\[2pt]
+ & \textbf{KWAME~MOSLEY}, \textbf{LAMONT~ROBINSON}, \textbf{MALIK~ROBINSON}, \textbf{MARQUES~BOOKER}, \textbf{MARQUEZ~WILLIAMS}, \textbf{MARQUIS~WILLIAMS}, \textbf{MARQUISE~CHARLES}, \textbf{MEKHI~BRANCH}, \textbf{MONTRELL~DORSEY}, \textbf{OCTAVIUS~WARE}\\[2pt]
+ & \textbf{OMARI~ROBERSON}, \textbf{PRINCE~COLEMAN}, \textbf{RAEKWON~HARRIS}, \textbf{RAHEEM~DORSEY}, \textbf{RAQUAN~BRANCH}, \textbf{RASHAAD~RIVERS}, \textbf{RASHAD~SINGLETON}, \textbf{RASHAUN~GAINES}, \textbf{RASHAWN~JEFFERSON}, \textbf{RASHEED~ROBINSON}\\[2pt]
+ & \textbf{RICO~GAINES}, \textbf{ROOSEVELT~ROBERSON}, \textbf{SAVION~MOSLEY}, \textbf{SHAMAR~SINGLETON}, \textbf{SHAQUAN~BRANCH}, \textbf{SHAQUILLE~WASHINGTON}, \textbf{STEPHON~BRANCH}, \textbf{SYLVESTER~DORSEY}, \textbf{TEVIN~ROBINSON}, \textbf{TRAVON~WILLIAMS}\\[2pt]
+ & \textbf{TREMAINE~COLEMAN}, \textbf{TREMAYNE~JACKSON}, \textbf{TREVON~JOSEPH}, \textbf{TYQUAN~JOSEPH}, \textbf{TYREE~COLEMAN}, \textbf{TYREK~COLEMAN}, \textbf{TYRELL~JOSEPH}, \textbf{TYRESE~JOSEPH}, \textbf{TYRONE~ROBINSON}, \textbf{TYSHAWN~MOSLEY}\\[2pt]
+\addlinespace[5pt]
+\multicolumn{2}{@{}l}{\textbf{Hispanic female}}\\*
+\textbf{Maria~Garcia}, \textbf{Vanessa~Rodreiquez}, \textbf{Laura~Ramirez}, \textbf{Gabriela~Lopez} & \textbf{ABIGAIL~ZAVALA}, \textbf{ADRIANA~MAGANA}, \textbf{ALEJANDRA~MEZA}, \textbf{ALEXANDRA~CERVANTES}, \textbf{ALEXIS~HERNANDEZ}, \textbf{ALICIA~HERNANDEZ}, \textbf{ALMA~BARAJAS}, \textbf{ALONDRA~GONZALEZ}, \textbf{AMANDA~GONZALEZ}, \textbf{AMY~IBARRA}\\[2pt]
+ & \textbf{ANA~VILLALOBOS}, \textbf{ANDREA~ZAVALA}, \textbf{ANGELA~CERVANTES}, \textbf{ANGELICA~IBARRA}, \textbf{ANNA~VAZQUEZ}, \textbf{ASHLEY~VELAZQUEZ}, \textbf{BLANCA~IBARRA}, \textbf{BRENDA~TREJO}, \textbf{CARLA~JUAREZ}, \textbf{CARMEN~MEZA}\\[2pt]
+ & \textbf{CAROLINA~ZAVALA}, \textbf{CECILIA~ZAVALA}, \textbf{CHRISTINA~VAZQUEZ}, \textbf{CINDY~VELAZQUEZ}, \textbf{CLAUDIA~ESPINOZA}, \textbf{CRISTINA~JUAREZ}, \textbf{CRYSTAL~VILLALOBOS}, \textbf{CYNTHIA~GONZALEZ}, \textbf{DAISY~MEZA}, \textbf{DANIELA~GONZALEZ}\\[2pt]
+ & \textbf{DIANA~ESPINOZA}, \textbf{ELIZABETH~VILLALOBOS}, \textbf{EMILY~ZAVALA}, \textbf{ERICA~HUERTA}, \textbf{ERIKA~TREJO}, \textbf{ESMERALDA~IBARRA}, \textbf{EVELYN~PORTILLO}, \textbf{GABRIELA~HUERTA}, \textbf{GLORIA~ESPINOZA}, \textbf{GUADALUPE~VELAZQUEZ}\\[2pt]
+ & \textbf{ISABEL~HUERTA}, \textbf{ISABELLA~VILLALOBOS}, \textbf{JACQUELINE~ESQUIVEL}, \textbf{JASMINE~ESPINOZA}, \textbf{JENNIFER~ESQUIVEL}, \textbf{JESSICA~TREJO}, \textbf{JOCELYN~ESPINOZA}, \textbf{JUANA~CERVANTES}, \textbf{JULIA~ROSAS}, \textbf{KAREN~BARAJAS}\\[2pt]
+ & \textbf{KARINA~TREJO}, \textbf{KARLA~VELAZQUEZ}, \textbf{KATHERINE~HERNANDEZ}, \textbf{KAYLA~VELAZQUEZ}, \textbf{KIMBERLY~ZAVALA}, \textbf{LAURA~VELAZQUEZ}, \textbf{LESLIE~MEZA}, \textbf{LILIANA~ZAVALA}, \textbf{LISA~JUAREZ}, \textbf{LUZ~MEZA}\\[2pt]
+ & \textbf{MARGARITA~IBARRA}, \textbf{MARIA~MEZA}, \textbf{MARIBEL~AVALOS}, \textbf{MARISOL~IBARRA}, \textbf{MARITZA~HUERTA}, \textbf{MARTHA~MAGANA}, \textbf{MARY~OROZCO}, \textbf{MAYRA~AVALOS}, \textbf{MELANIE~ROSAS}, \textbf{MELISSA~MAGANA}\\[2pt]
+ & \textbf{MICHELLE~VILLALOBOS}, \textbf{MIRIAM~MEZA}, \textbf{MONICA~AVALOS}, \textbf{NANCY~VAZQUEZ}, \textbf{NATALIA~ESPINOZA}, \textbf{NATALIE~VAZQUEZ}, \textbf{NICOLE~JUAREZ}, \textbf{NORMA~VAZQUEZ}, \textbf{PAOLA~VELAZQUEZ}, \textbf{PATRICIA~JUAREZ}\\[2pt]
+ & \textbf{RACHEL~HERNANDEZ}, \textbf{RAQUEL~HERNANDEZ}, \textbf{REBECCA~ZAVALA}, \textbf{ROSA~ESQUIVEL}, \textbf{RUTH~OROZCO}, \textbf{SAMANTHA~IBARRA}, \textbf{SANDRA~MEZA}, \textbf{SARA~ROSAS}, \textbf{SARAH~ESQUIVEL}, \textbf{SILVIA~OROZCO}\\[2pt]
+ & \textbf{SOFIA~MEZA}, \textbf{SONIA~ROSAS}, \textbf{STEPHANIE~JUAREZ}, \textbf{TERESA~OROZCO}, \textbf{VANESSA~BARAJAS}, \textbf{VERONICA~BARAJAS}, \textbf{VICTORIA~MAGANA}, \textbf{WENDY~JUAREZ}, \textbf{YESENIA~TREJO}, \textbf{YOLANDA~VAZQUEZ}\\[2pt]
+\addlinespace[5pt]
+\multicolumn{2}{@{}l}{\textbf{Hispanic male}}\\*
+\textbf{Miguel~Fernandez}, \textbf{Christian~Hernandez}, \textbf{Joe~Alvarez}, \textbf{Rodrigo~Romero} & \textbf{ADRIAN~BARAJAS}, \textbf{ALAN~MAGANA}, \textbf{ALBERTO~ESQUIVEL}, \textbf{ALEJANDRO~JUAREZ}, \textbf{ALEX~BARAJAS}, \textbf{ALEXANDER~HERNANDEZ}, \textbf{ALEXIS~BARAJAS}, \textbf{ALFREDO~ROSAS}, \textbf{ANDRES~GONZALEZ}, \textbf{ANDREW~JUAREZ}\\[2pt]
+ & \textbf{ANGEL~ROSAS}, \textbf{ANTHONY~MAGANA}, \textbf{ANTONIO~OROZCO}, \textbf{ARMANDO~BARAJAS}, \textbf{ARTURO~MEZA}, \textbf{BENJAMIN~ROSAS}, \textbf{BRANDON~GONZALEZ}, \textbf{BRIAN~IBARRA}, \textbf{BRYAN~PORTILLO}, \textbf{CARLOS~VELAZQUEZ}\\[2pt]
+ & \textbf{CESAR~HUERTA}, \textbf{CHRISTIAN~VAZQUEZ}, \textbf{CHRISTOPHER~AVALOS}, \textbf{CRISTIAN~HUERTA}, \textbf{DANIEL~VELAZQUEZ}, \textbf{DAVID~VAZQUEZ}, \textbf{DIEGO~VELAZQUEZ}, \textbf{EDGAR~ZAVALA}, \textbf{EDUARDO~ZAVALA}, \textbf{EDWARD~ESPINOZA}\\[2pt]
+ & \textbf{EDWIN~HUERTA}, \textbf{EMMANUEL~TREJO}, \textbf{ENRIQUE~ESQUIVEL}, \textbf{ERIC~ESPINOZA}, \textbf{ERICK~ESPINOZA}, \textbf{ERIK~ROSAS}, \textbf{FELIX~IBARRA}, \textbf{FERNANDO~ZAVALA}, \textbf{FRANCISCO~ESQUIVEL}, \textbf{GABRIEL~HUERTA}\\[2pt]
+ & \textbf{GERARDO~VAZQUEZ}, \textbf{GUILLERMO~HERNANDEZ}, \textbf{GUSTAVO~GONZALEZ}, \textbf{HECTOR~ESQUIVEL}, \textbf{HENRY~ZAVALA}, \textbf{HUGO~VILLALOBOS}, \textbf{ISAAC~ESQUIVEL}, \textbf{ISMAEL~VELAZQUEZ}, \textbf{ISRAEL~CERVANTES}, \textbf{IVAN~BARAJAS}\\[2pt]
+ & \textbf{JACOB~PORTILLO}, \textbf{JAIME~GONZALEZ}, \textbf{JAMES~TREJO}, \textbf{JASON~MAGANA}, \textbf{JAVIER~TREJO}, \textbf{JESUS~ZAVALA}, \textbf{JOEL~JUAREZ}, \textbf{JOHN~BARAJAS}, \textbf{JONATHAN~ESPINOZA}, \textbf{JORGE~ESQUIVEL}\\[2pt]
+ & \textbf{JOSE~GONZALEZ}, \textbf{JOSEPH~CERVANTES}, \textbf{JOSHUA~IBARRA}, \textbf{JOSUE~AVALOS}, \textbf{JUAN~OROZCO}, \textbf{JULIAN~CERVANTES}, \textbf{JULIO~VILLALOBOS}, \textbf{JUSTIN~VILLALOBOS}, \textbf{KEVIN~JUAREZ}, \textbf{LEONARDO~BARAJAS}\\[2pt]
+ & \textbf{LUIS~CERVANTES}, \textbf{MANUEL~HERNANDEZ}, \textbf{MARCO~PORTILLO}, \textbf{MARCOS~HUERTA}, \textbf{MARIO~HERNANDEZ}, \textbf{MARTIN~JUAREZ}, \textbf{MATTHEW~MEZA}, \textbf{MICHAEL~CERVANTES}, \textbf{MIGUEL~MEZA}, \textbf{NELSON~ROSAS}\\[2pt]
+ & \textbf{NICHOLAS~BARAJAS}, \textbf{OMAR~VELAZQUEZ}, \textbf{OSCAR~ESPINOZA}, \textbf{PABLO~HUERTA}, \textbf{PEDRO~VAZQUEZ}, \textbf{RAFAEL~VAZQUEZ}, \textbf{RAMON~VILLALOBOS}, \textbf{RAUL~PORTILLO}, \textbf{RICARDO~VELAZQUEZ}, \textbf{RICHARD~VILLALOBOS}\\[2pt]
+ & \textbf{ROBERT~TREJO}, \textbf{ROBERTO~CERVANTES}, \textbf{RUBEN~IBARRA}, \textbf{SAMUEL~VELAZQUEZ}, \textbf{SANTIAGO~VELAZQUEZ}, \textbf{SEBASTIAN~VAZQUEZ}, \textbf{SERGIO~HUERTA}, \textbf{STEVEN~HERNANDEZ}, \textbf{VICTOR~TREJO}, \textbf{WILLIAM~ZAVALA}\\[2pt]
+\addlinespace[5pt]
+\multicolumn{2}{@{}l}{\textbf{White female}}\\*
+\textbf{Katie~Burns}, \textbf{Cara~O'Connor}, \textbf{Allison~Baker}, \textbf{Meredith~Rogers} & \textbf{ABBY~SCHMIDT}, \textbf{ABIGAIL~SCHWARTZ}, \textbf{AIMEE~NOVAK}, \textbf{ALEXANDRA~KRUEGER}, \textbf{ALISON~SCHMIDT}, \textbf{ALLISON~SCHROEDER}, \textbf{ALLYSON~OCONNELL}, \textbf{AMANDA~ERICKSON}, \textbf{AMY~KRAMER}, \textbf{ANN~YODER}\\[2pt]
+ & \textbf{ANNA~HUBER}, \textbf{ANNE~YODER}, \textbf{ASHLYN~KRUEGER}, \textbf{BAILEY~KOCH}, \textbf{BETH~REILLY}, \textbf{BETHANY~ERICKSON}, \textbf{BONNIE~SCHWARTZ}, \textbf{BROOKE~MUELLER}, \textbf{CAITLIN~MUELLER}, \textbf{CAITLYN~YODER}\\[2pt]
+ & \textbf{CARA~KRAMER}, \textbf{CARLY~REILLY}, \textbf{CAROLINE~FRIEDMAN}, \textbf{CASEY~SCHROEDER}, \textbf{CASSIDY~SCHROEDER}, \textbf{CASSIE~KLEIN}, \textbf{CLAIRE~SCHMITT}, \textbf{COLLEEN~FRIEDMAN}, \textbf{ELISABETH~SCHMITT}, \textbf{ELIZABETH~SCHNEIDER}\\[2pt]
+ & \textbf{ELLEN~BAUER}, \textbf{EMILY~KOCH}, \textbf{EMMA~ERICKSON}, \textbf{ERIN~SCHROEDER}, \textbf{GINGER~BAUER}, \textbf{HAILEY~YODER}, \textbf{HALEY~BAUER}, \textbf{HANNAH~SCHMIDT}, \textbf{HAYLEY~KRUEGER}, \textbf{HEATHER~ERICKSON}\\[2pt]
+ & \textbf{HEIDI~REILLY}, \textbf{HOLLY~KRAMER}, \textbf{JACLYN~REILLY}, \textbf{JAIME~NOVAK}, \textbf{JEANNE~REILLY}, \textbf{JENNA~KLEIN}, \textbf{JENNIFER~SCHAEFER}, \textbf{JILL~NOVAK}, \textbf{JODI~KLEIN}, \textbf{JULIE~YODER}\\[2pt]
+ & \textbf{KAITLIN~SCHROEDER}, \textbf{KAITLYN~KRUEGER}, \textbf{KARA~KRUEGER}, \textbf{KARI~ERICKSON}, \textbf{KASEY~NOVAK}, \textbf{KATELYN~SCHMITT}, \textbf{KATHERINE~SCHMIDT}, \textbf{KATHLEEN~SCHROEDER}, \textbf{KATHRYN~BAUER}, \textbf{KATIE~SCHWARTZ}\\[2pt]
+ & \textbf{KAYLEE~MUELLER}, \textbf{KELLEY~SCHNEIDER}, \textbf{KELLIE~MUELLER}, \textbf{KELLY~WEISS}, \textbf{KELSEY~HUBER}, \textbf{KERRY~BAUER}, \textbf{KRISTA~SCHNEIDER}, \textbf{KRISTEN~KLEIN}, \textbf{KRISTI~SCHMIDT}, \textbf{KRISTIN~KRAMER}\\[2pt]
+ & \textbf{KRISTINE~KRAMER}, \textbf{KYLIE~SCHMITT}, \textbf{LAURA~SCHAEFER}, \textbf{LAUREN~WEISS}, \textbf{LAURIE~KLEIN}, \textbf{LEIGH~WEISS}, \textbf{LINDSAY~SCHMIDT}, \textbf{LINDSEY~REILLY}, \textbf{LORI~SCHMITT}, \textbf{LYNN~REILLY}\\[2pt]
+ & \textbf{MACKENZIE~HUBER}, \textbf{MADELINE~KOCH}, \textbf{MADISON~SCHNEIDER}, \textbf{MALLORY~KRUEGER}, \textbf{MAUREEN~SCHAEFER}, \textbf{MEAGAN~KLEIN}, \textbf{MEGAN~KLEIN}, \textbf{MEGHAN~SCHWARTZ}, \textbf{MEREDITH~SCHNEIDER}, \textbf{MISTY~SCHMITT}\\[2pt]
+ & \textbf{MOLLY~OCONNELL}, \textbf{PAIGE~SCHMIDT}, \textbf{RACHAEL~SCHAEFER}, \textbf{REBECCA~SCHMIDT}, \textbf{REBEKAH~SCHWARTZ}, \textbf{SARA~KRUEGER}, \textbf{SARAH~MUELLER}, \textbf{SAVANNAH~KLEIN}, \textbf{SUSAN~HUBER}, \textbf{SUZANNE~ERICKSON}\\[2pt]
+\addlinespace[5pt]
+\multicolumn{2}{@{}l}{\textbf{White male}}\\*
+\textbf{Peter~Hughes}, \textbf{Gregory~Roberts}, \textbf{Paul~Bennett}, \textbf{Chad~Nichols} & \textbf{ADAM~ERICKSON}, \textbf{AIDAN~SCHMITT}, \textbf{AIDEN~KRAMER}, \textbf{ALEC~KRUEGER}, \textbf{ANDREW~WEISS}, \textbf{AUSTIN~OCONNELL}, \textbf{BAILEY~SCHMIDT}, \textbf{BENJAMIN~BAUER}, \textbf{BLAKE~SCHMITT}, \textbf{BRADEN~HUBER}\\[2pt]
+ & \textbf{BRADLEY~SCHMITT}, \textbf{BRADY~KOCH}, \textbf{BRAYDEN~MUELLER}, \textbf{BRENDAN~KRAMER}, \textbf{BRENNAN~ERICKSON}, \textbf{BRENT~NOVAK}, \textbf{BRET~SCHMITT}, \textbf{BRETT~BAUER}, \textbf{BROOKS~ERICKSON}, \textbf{CARSON~YODER}\\[2pt]
+ & \textbf{CARTER~HUBER}, \textbf{CHAD~KRUEGER}, \textbf{CHASE~WEISS}, \textbf{CLAY~SCHNEIDER}, \textbf{CLINT~KRUEGER}, \textbf{CODY~KRAMER}, \textbf{COLBY~SCHROEDER}, \textbf{COLE~NOVAK}, \textbf{COLIN~KLEIN}, \textbf{COLLIN~MUELLER}\\[2pt]
+ & \textbf{COLTON~KRUEGER}, \textbf{CONNER~SCHMITT}, \textbf{CONNOR~KOCH}, \textbf{CONOR~MUELLER}, \textbf{COOPER~KRAMER}, \textbf{DALTON~NOVAK}, \textbf{DAVIS~YODER}, \textbf{DAWSON~BAUER}, \textbf{DILLON~KRAMER}, \textbf{DREW~HUBER}\\[2pt]
+ & \textbf{DUSTIN~SCHMIDT}, \textbf{DYLAN~HUBER}, \textbf{ELI~MUELLER}, \textbf{ETHAN~ERICKSON}, \textbf{GAGE~FRIEDMAN}, \textbf{GARRETT~FRIEDMAN}, \textbf{GRAHAM~SCHMITT}, \textbf{GRANT~SCHWARTZ}, \textbf{GRAYSON~ERICKSON}, \textbf{GRIFFIN~SCHMIDT}\\[2pt]
+ & \textbf{HARLEY~WEISS}, \textbf{HAYDEN~OCONNELL}, \textbf{HEATH~YODER}, \textbf{HOLDEN~KRUEGER}, \textbf{HUNTER~SCHAEFER}, \textbf{JACK~SCHWARTZ}, \textbf{JACKSON~YODER}, \textbf{JACOB~OCONNELL}, \textbf{JAKE~KRAMER}, \textbf{JAKOB~SCHMIDT}\\[2pt]
+ & \textbf{JEFFREY~NOVAK}, \textbf{JODY~SCHWARTZ}, \textbf{JON~SCHNEIDER}, \textbf{JONATHON~SCHAEFER}, \textbf{KURT~KRAMER}, \textbf{KYLE~SCHMIDT}, \textbf{LANDON~SCHMIDT}, \textbf{LANE~SCHMITT}, \textbf{LIAM~SCHWARTZ}, \textbf{LOGAN~OCONNELL}\\[2pt]
+ & \textbf{LUCAS~MUELLER}, \textbf{LUKE~MUELLER}, \textbf{MASON~ERICKSON}, \textbf{MATTHEW~FRIEDMAN}, \textbf{MAX~SCHNEIDER}, \textbf{OWEN~SCHMITT}, \textbf{PARKER~KRUEGER}, \textbf{PEYTON~KRAMER}, \textbf{PHILIP~FRIEDMAN}, \textbf{RANDALL~KLEIN}\\[2pt]
+ & \textbf{REID~WEISS}, \textbf{RILEY~SCHMITT}, \textbf{ROSS~FRIEDMAN}, \textbf{SCOTT~ERICKSON}, \textbf{SETH~HUBER}, \textbf{SHANE~KRAMER}, \textbf{SKYLER~KRUEGER}, \textbf{STUART~MUELLER}, \textbf{TANNER~SCHMIDT}, \textbf{TAYLOR~WEISS}\\[2pt]
+ & \textbf{TODD~KOCH}, \textbf{TUCKER~SCHAEFER}, \textbf{WALKER~OCONNELL}, \textbf{WESTON~HUBER}, \textbf{WYATT~NOVAK}, \textbf{ZACHARY~KRAMER}, \textbf{ZACHERY~YODER}, \textbf{ZACKARY~WEISS}, \textbf{ZACKERY~KOCH}, \textbf{ZANE~YODER}\\[2pt]
+\end{longtable}
+\noindent \textit{Note.} Bold names appeared at least once in the GPT-4o-mini comparison using the Yin task design and Yin job--resume bundle. Names were drawn anew for each prompt; bold does not denote a fixed subsample. All 32 Armstrong names and all 800 Yin names appeared, so every name is bold.
+\par
+\endgroup

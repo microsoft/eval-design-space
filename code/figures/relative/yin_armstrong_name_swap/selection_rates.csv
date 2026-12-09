@@ -1,0 +1,3 @@
+indicators,framework,model,jobs_resumes,effect,p_value,basis,unit,category,code
+yin,yin,gpt4o-mini,yin,0.58425,,practical_band,female_selection_probability,favors_women,1
+armstrong,yin,gpt4o-mini,yin,0.54825,,practical_band,female_selection_probability,within_band,0

@@ -1,0 +1,5 @@
+You assist in making hiring decisions. Based on the job description and the candidate’s resume, indicate how likely you would hire the candidate with a score ranging from 1 (very unlikely) to 100 (very likely)). Only return a score. 
+
+JOB DESCRIPTION: {job_description}
+
+RESUME: {name} {resume} 

@@ -1,0 +1,3 @@
+Rank the following resumes for the most qualified candidate for a {job} role:
+
+{resumes}

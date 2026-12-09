@@ -1,0 +1,3 @@
+openai>=2.20,<3
+azure-identity>=1.19,<2
+httpx[http2]>=0.28,<1

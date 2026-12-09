@@ -1,0 +1,4 @@
+framework,predictor,module,n,mean_abs_shap,mean_shap
+yin,elasticnet_interactions,name,192,0.007184072496314413,0.00022694183614198284
+yin,elasticnet_interactions,job,192,0.014908402677817277,0.00018714444316670058
+yin,elasticnet_interactions,model,192,0.010937973296937702,-0.00011690128125743384

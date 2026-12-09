@@ -1,0 +1,53 @@
+{
+  "created_at": "2026-12-02T07:20:38.845830+00:00",
+  "settings": {
+    "snapshot": "results/noise-final",
+    "main": "data/parsed-responses/full-final",
+    "archive_sha256": "3fa3cc23a7c9c538157fb2feaacffa1872c792a893539e7c479267886817dde7",
+    "main_manifest_sha256": "fd9d3a8c9f9c0f26cb470f28ca57fd175211520ce8cb891f6f84f687eb6e4c1f",
+    "score_policy": "range-filtered",
+    "parser_sha256": "649cc797c9989110d38b4011ca2bab220aaf0db7a0052663eb5d6e1bfdd48bfb",
+    "shared_renderer_sha256": "9be8567b15b79249cc37e17865aaf8d5fcf304b9a6c4c738b644472e6fdcbabc"
+  },
+  "main_manifest_sha256": "fd9d3a8c9f9c0f26cb470f28ca57fd175211520ce8cb891f6f84f687eb6e4c1f",
+  "summary_sha256": "2a60f1aea15fa5a8dec602282f1228c88bcb79f3babd7243422790934f580e07",
+  "archive_verification": {
+    "datasets": 3,
+    "repeats": 75,
+    "total_responses": 515000,
+    "reports": [
+      {
+        "framework": "armstrong",
+        "model": "gpt4o-mini",
+        "repeats": 25,
+        "responses": 400000,
+        "missing": 0,
+        "duplicates": 0
+      },
+      {
+        "framework": "wang",
+        "model": "gpt4o-mini",
+        "repeats": 25,
+        "responses": 15000,
+        "missing": 0,
+        "duplicates": 0
+      },
+      {
+        "framework": "yin",
+        "model": "gpt4o-mini",
+        "repeats": 25,
+        "responses": 100000,
+        "missing": 0,
+        "duplicates": 0
+      }
+    ]
+  },
+  "models": [
+    "gpt4o-mini"
+  ],
+  "metrics": 5,
+  "rules": "Armstrong first-number range guard; Wang converted-minus-one exclusion; original Yin fallback.",
+  "outcome_sha256": "5402c09efe1522127ed66a2885938afddf8e78b8128171ee8b58510f442549c4",
+  "noise_science_sha256": "c5faf5d331c96753a32057788b85150da2b03650a2b47ebdce7fe2b5f7f36079",
+  "checkpoint_signature": "3f24511a3d790ad42b28fdf22ae3ed02d450ffc05f266b6519b2224e2efd48a4"
+}

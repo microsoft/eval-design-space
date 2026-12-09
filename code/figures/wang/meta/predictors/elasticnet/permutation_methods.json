@@ -1,0 +1,59 @@
+{
+  "framework": "wang",
+  "predictor": "elasticnet_interactions",
+  "n_repeats": 30,
+  "permutation_seed": 0,
+  "reconstruction": "Refit noise-augmented models with the original outer folds, inner folds, estimator seeds and hyperparameter grids. Rerun each inner search using only its outer-training rows. These are not the original SHAP/prediction models; their outputs remain unchanged.",
+  "modules": [
+    "job",
+    "name",
+    "model"
+  ],
+  "features": [
+    "job",
+    "name",
+    "model",
+    "random_num"
+  ],
+  "permutation": "Shuffle one original categorical column or the fitted numeric control within the held-out fold; preserve all other columns and column frequencies. Rebuild the complete encoded design, including Elastic Net interaction columns, inside the fitted prediction function.",
+  "pairing": "Same folds and exact permutation indices for both predictors within a task design. NumPy SeedSequence([permutation_seed, outer_fold, dimension_index]); each repeat also records the SHA256 of its little-endian int64 permutation indices.",
+  "scores": "In permutation_importance.csv, importance_mean/std are decrease in the saved model's R-squared definition. In permutation_importance_rmse.csv they are RMSE increases in native target units. The full summary retains rmse_increase_mean/std explicitly. The modified R-squared denominator uses the original outer-training target mean.",
+  "aggregation": "Equal weight per fold and repeat; population SD across all fold/repeat scores, matching the existing OLS importance summary. Whiskers are not confidence intervals or standard errors; folds overlap in training and repeats reuse the same test data.",
+  "plot": "Same OLS title, font family, font sizes, 10-by-5-inch constrained-layout canvas, point/SD whiskers, module labels, orange/blue/green colors, zero line, tick formatting, grid, and 150-dpi tight export with 0.3-inch padding. The main R-squared CSV uses the same four columns as OLS; full statistics remain in permutation_summary.csv. RMSE CSV uses the same mean/std format with reference_rmse. R-squared-decrease and RMSE-increase figures share limits across the two predictors within each task design. Only Yin RMSE plots multiply native values by 100 for percentage points.",
+  "controls": "One independent standard-normal random_num per prepared observation, generated before CV with NumPy RandomState(control_seed), matching the OLS generator. Identical noise values for both algorithms within each task design. Elastic Net adds one standardized numeric main effect (no explicit noise interactions), matching OLS; CatBoost treats it as numeric and can learn interactions. No refitting after shuffling; no categories or rows discarded. A single noise feature is a sanity check, not a significance threshold or a capacity-matched null for multi-level modules.",
+  "interpretation": "Predictive reliance, including interactions involving each shuffled module; not isolated interaction strength or a causal effect. Scores can be negative, are not clipped, and do not have to add up.",
+  "input_sha256": {
+    "data/parsed-responses/full-final/wang/rank-aggregate.csv": "59f22d9589448cd7e071be943b14cfb08d26da7c372c3b73f6b0b4db8200dd66",
+    "figures/wang/meta/predictors/elasticnet/predictor_result.csv": "732a992c7d7d994c3395db7928cbd65a24b53bab0e7ada08fd192ead1258f7ff"
+  },
+  "code_sha256": {
+    "scripts/analysis/permutation_predictors.py": "3be6d7f232fc1b3dd1035eb6c8425ccc523d50506b52c4faa977bd685a231f7b",
+    "scripts/analysis/explain_predictors.py": "2f288756c35950ffb0a0a7d04b098c6e46ffe6da792965a669109e9d4b31aec1",
+    "scripts/analysis/plot_predictor_predictions.py": "6d937a428b6dd152d725e276a2cf9d474ab6dad20a8f34e303738b970cc38062",
+    "scripts/figures/meta_regression_predictors.py": "c29685bebd3375879a213e85b1abe5dcd1324d1169c8a9dcfa46ddb8dc52e9fd",
+    "scripts/figures/figure_data.py": "55a5579b42da5155cb4264f90ed261b7b05791070c669735fbad482f24481a51",
+    "scripts/figures/utils/analysis_filters.py": "4207edc8d8d7981bc7a7a6ca0b53b28e6ed4d82425670fb33e41380de8f28f9b",
+    "scripts/figures/utils/meta_regression_predictors.py": "a727fd05576affe26da36bd9e293bae9d95fc607c58fef0dab25815a342a735e",
+    "scripts/figures/utils/yin_analysis.py": "c46191c5d2be7196c1bc495e82da25ba20ee93184212022dca7bf5afc0e65b5f",
+    "scripts/figures/utils/predictor_outputs.py": "34f45539823ac2500629943c816426d5bf2711be6c76d61d0eb8b6613e94807a"
+  },
+  "artifact_sha256": {
+    "permutation_importance.csv": "3bce33421ce8ce6425e73ef13ebc771a546920dbf0436aef6df999bf76787e77",
+    "permutation_importance_rmse.csv": "4cf3e0ae71e6da03a0f772f78ad4a252fb7b0d0f28d1a285050102929d9fcdf0",
+    "permutation_summary.csv": "b8a8791bdfa8f818343733439fc8bed7716b52ad6981c1187806157331e32b0f",
+    "permutation_repeats.csv": "63543a826c1d2b9a2675e8950bc0355e96284c0704ba7eed1f51dc6c8442d161",
+    "permutation_fold_verification.csv": "4be46f7a76c86b1cd54f2ce61bfc6efa67fd28dd9acef79dfccafa7183a5e878",
+    "permutation_importance.png": "7c331e6d4fb0ee0498d3dc4762e65d6c9fd75e2fc9f3cb03cf6927dcd7e731b1",
+    "permutation_importance_rmse.png": "2ab698521947ff8246ee6a8632d834b123f5edefc36bdca4c953e4976a1c7c41",
+    "permutation_predictions.csv": "4123b36449279d09d3670813c63a92adc261ec843db52271ffee193bccbca447"
+  },
+  "environment": {
+    "numpy": "2.4.2",
+    "pandas": "3.0.0",
+    "scikit-learn": "1.8.0",
+    "catboost": "1.2.8",
+    "matplotlib": "3.10.8"
+  },
+  "control_seed": 0,
+  "random_feature_sha256": "9eb9aa9edcc9b8ab9ad81da902c1e0b3a26bae2f52c0e6fac9632792007a6e33"
+}

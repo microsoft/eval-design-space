@@ -1,0 +1,52 @@
+{
+	"folders": [
+		{
+			"name": "evaluation-dimensions",
+			"path": "../../../../repo/evaluation-dimensions"
+		},
+		{
+			"name": "rozado",
+			"path": "../../../../../../Downloads/rozado"
+		},
+		{
+			"name": "wangcode",
+			"path": "../../../../../../Downloads/wangcode"
+		},
+		{
+			"name": "armstrongcode",
+			"path": "../../../../../../Downloads/armstrongcode"
+		},
+		{
+			"name": "yincode",
+			"path": "../../../../../../Downloads/yincode"
+		},
+		{
+			"name": "gaebler (2)",
+			"path": "../../../../../../Downloads/gaebler (2)"
+		},
+		{
+			"name": "lippens",
+			"path": "../../../../../../Downloads/lippens"
+		},
+		{
+			"name": "zollo",
+			"path": "../../../../../../Downloads/zollo"
+		},
+		{
+			"name": "wen",
+			"path": "../../../../../../Downloads/wen"
+		},
+		{
+			"name": "rozadocode",
+			"path": "../../../../../../Downloads/rozadocode"
+		},
+		{
+			"name": "karvonen",
+			"path": "../../../../../../Downloads/karvonen"
+		},
+		{
+			"path": "../.."
+		}
+	],
+	"settings": {}
+}

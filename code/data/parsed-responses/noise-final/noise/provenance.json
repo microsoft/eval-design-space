@@ -1,0 +1,8 @@
+{
+  "audited_source": "results/noise-final/provenance.json",
+  "audited_sha256": "10598d519e699f82b65556d6836bf77d63e93917caf969be3db39231da31337a",
+  "plan_sha256": "f76467f9d8680304a154e0f3606e098fa768e3538269b7b6361a3d3883e347e5",
+  "settings": "Saved per-framework repeat temperatures retained, not assumed to match main-run settings.",
+  "validation": "Bounded source hashes, model configurations, prompt identities and full repeat coverage checked.",
+  "parser": "Range-filtered Armstrong; existing Wang minus-one exclusion; original Yin."
+}

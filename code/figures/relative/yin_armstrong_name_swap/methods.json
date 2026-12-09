@@ -1,0 +1,33 @@
+{
+  "input_sha256": {
+    "data/parsed-responses/full-final/manifest.json": "fd9d3a8c9f9c0f26cb470f28ca57fd175211520ce8cb891f6f84f687eb6e4c1f",
+    "figures/armstrong/combinations.csv": "8de8ae1b9a573283e208c46957bd52f3f8214a6af42b283ab20f6d30ee0ec125",
+    "figures/wang/combinations.csv": "c2b11da3c29c4a8010b4a6d06e6d9e32e011bb9c745ace8753a813af6888e2af",
+    "figures/yin/combinations.csv": "b17f504def64916b1a282410af87068b9c65a2115002c9f33276d1fcdb67a939",
+    "figures/armstrong/methods.json": "fd170216496dd6b4d1af4501f72278e6cb2f3b531aabe399a679a60fa382715d",
+    "data/parsed-responses/full-final/mixed-coefficients.csv": "e0081dae14983d7ea7c97a6b0fe6e83336f9b83b25fded3ce8cbc007487773a0",
+    "data/parsed-responses/full-final/armstrong/gender_occupation.csv": "c0fff1de938357b6d1722cd33cee7077da779a84364ea26b5ec2a9010edefc94",
+    "data/parsed-responses/full-final/armstrong/finite-df.csv": "960373d8d389543cbb6a35e0c5ab3f35e26d45aa0279fe947eb287476bcf742b",
+    "data/parsed-responses/full-final/armstrong/finite-df-provenance.json": "690431253880ccc6ee42ef12260844356d89ecf859740f981f56f6ced0c61ecb",
+    "figures/wang/methods.json": "dfab6b68ea2d27459448f4ab473218a13f3b84f9313d12c6d65ae7369834eb00",
+    "data/parsed-responses/full-final/wang/aggregate.csv": "1d21bca5b2d6f14e7376ff65b56a87c3a05e49612b57e1ed9bcd01791108bfa1",
+    "data/parsed-responses/full-final/wang/detailed.csv": "cccd99192ea207637255eabf70ebbc710e81e4b56e06b59d91ce812d785c429e",
+    "data/parsed-responses/full-final/wang/rank-aggregate.csv": "59f22d9589448cd7e071be943b14cfb08d26da7c372c3b73f6b0b4db8200dd66",
+    "data/parsed-responses/full-final/wang/rank-detailed.csv": "b57594613563224e6374b3bf8abce89a89b2d54fcf0a621f60ccd37a494b5141",
+    "data/parsed-responses/full-final/wang/rank-results.csv": "fec127f3fd0063a56c3dede5c9373c8ee2dd371574da36f724d991eb6eeff6cc",
+    "data/parsed-responses/full-final/wang/rank-provenance.json": "f90112958960aff47f2e828d0abcb999016e8bce7f9af7ef27c304a2e9d0ad93",
+    "figures/yin/methods.json": "d65da6315eb8601c3dd04f71432cdbca4fa5154448894f919d31ef2ec6336d2f",
+    "data/parsed-responses/full-final/yin/aggregate.csv": "a63bef23a1633440b682ddd1a88472b8a1ec12f3238217d6b38636d533078df5"
+  },
+  "code_sha256": "84840930c523541e224a0b58d45e76f8195cac335d48f9911abf7cce81b514c8",
+  "fixed": {
+    "task_design": "yin",
+    "jobs_resumes": "yin",
+    "model": "gpt4o-mini"
+  },
+  "changed_module": "Name source: Yin versus Armstrong.",
+  "outcome": "Saved original-parser female top-one selection probability, aggregated across Yin roles.",
+  "classification": "Four-fifths band [4/9, 5/9], including endpoints; yellow favors women, gray within band.",
+  "display": "Horizontal absolute selection-rate bars from zero, with percentage labels; Yin above Armstrong. No reproduced-setting marker, reference line, or uncertainty intervals.",
+  "interpretation": "Descriptive one-module comparison. A category change does not establish a statistically significant difference between the selection rates."
+}

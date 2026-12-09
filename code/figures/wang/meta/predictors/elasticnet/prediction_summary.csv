@@ -1,0 +1,2 @@
+framework,predictor,n_observations,n_splits,r2_mode,mean_cv_r2,std_cv_r2,mean_cv_rmse,std_cv_rmse,pooled_oof_rmse
+wang,elasticnet_interactions,378,5,modified,0.37750164158121874,0.17831998059375198,0.0991730839594406,0.021872369292639995,0.1014737051714348

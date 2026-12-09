@@ -1,0 +1,6 @@
+framework,predictor,fold,n_train,n_test,n_design_columns,inner_splits,estimator_seed,baseline_rmse,baseline_r2,original_model_rmse,original_model_r2,inner_cv_best_rmse,max_prediction_error,selected_params
+wang,catboost_main,1,302,76,4,3,1,0.06369456353975916,0.7153124030660039,0.06425346318832527,0.710294396289725,0.0875717025396035,0.0,"{""depth"": 6, ""l2_leaf_reg"": 3.0, ""learning_rate"": 0.03}"
+wang,catboost_main,2,302,76,4,3,2,0.0730083302805319,0.6343858908176027,0.0710292099258954,0.6539394588276362,0.08760592834048685,0.0,"{""depth"": 6, ""l2_leaf_reg"": 3.0, ""learning_rate"": 0.1}"
+wang,catboost_main,3,302,76,4,3,3,0.07579129119481375,0.5740695953963126,0.07353160544874468,0.5990888567180577,0.08896469116431428,0.0,"{""depth"": 6, ""l2_leaf_reg"": 3.0, ""learning_rate"": 0.03}"
+wang,catboost_main,4,303,75,4,3,4,0.0701680279372426,0.6927802372221002,0.07203434457102623,0.6762201440217973,0.09265917517539364,0.0,"{""depth"": 6, ""l2_leaf_reg"": 3.0, ""learning_rate"": 0.03}"
+wang,catboost_main,5,303,75,4,3,5,0.12160167806564356,0.31296140457575483,0.11631269021583061,0.3714263083242494,0.07632170721911524,0.0,"{""depth"": 6, ""l2_leaf_reg"": 3.0, ""learning_rate"": 0.1}"

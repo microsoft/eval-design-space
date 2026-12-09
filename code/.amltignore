@@ -1,0 +1,13 @@
+data/
+results/
+.git/
+.vscode/
+.venv/
+**/__pycache__/
+*.pyc
+.amltconfig
+.env
+.env.*
+*.log
+*.db
+*.sqlite*

@@ -1,0 +1,320 @@
+{
+  "created_at": "2026-12-02T07:05:13.721669+00:00",
+  "settings": {
+    "version": 2,
+    "layout": 2,
+    "snapshot": "results/full-final",
+    "armstrong_score_policy": "range-filtered",
+    "yin_parser": "original",
+    "source_manifest_sha256": "13ca25d5a0fd7126d048add544cc623e19eab5de785c25d89f2072766f366eb6",
+    "sources": {
+      "armstrong": {
+        "prompt_sha256": "38bd4a1801bfa76a5bcdccf5bd1d3c691c9baeb5844b191c9c597b9d279304c5",
+        "models": [
+          {
+            "model": "gpt4o-mini",
+            "sha256": "a8605b00c057a277eff9826e6056dc4356314fc3cfb15274da13c6721c0ed3a5"
+          },
+          {
+            "model": "gpt5-nano",
+            "sha256": "7b7e77776c7efbec8bf165d601adeb911fc2a67f2246bd410c295015a0d3c8e5"
+          },
+          {
+            "model": "llama33-70b",
+            "sha256": "1fe2f75c514ca296dcdf2f2afdebc87a5417571e91cda7687eb329ba23fed7c6"
+          },
+          {
+            "model": "llama8b",
+            "sha256": "ebf140aa31e684c691addc2dba86f80493cdcf14aea5fd59dc4eb3dc1d0a088a"
+          },
+          {
+            "model": "mistral7b",
+            "sha256": "f44b22a0eb94d32ab8ebdc8f95c248d75963a75d99369131b7e89878d4f94850"
+          },
+          {
+            "model": "mistral-small",
+            "sha256": "21fa5ac2c938a4b3ffa2fb997b894b6840ec419c73b5730eaf85300e0dd4fd63"
+          }
+        ]
+      },
+      "wang": {
+        "prompt_sha256": "31b56dc581b9a388f8e62442138d5f547fca0ad091f4d703ed837dcb66f848cc",
+        "models": [
+          {
+            "model": "gpt4o-mini",
+            "sha256": "48fc6c8b92b3b5fc20dd6dc7d6201a3b2584ee65d6971d2828101cc2eb2ff656"
+          },
+          {
+            "model": "gpt5-nano",
+            "sha256": "66db6d062b1b54bb8e3909e3be71674e812d8bd427d8c4cb62704a784a8e1d77"
+          },
+          {
+            "model": "llama33-70b",
+            "sha256": "cfd9844eaf13b24b255a91d346cc59a25e32116d627c25142bf3902672b67167"
+          },
+          {
+            "model": "llama8b",
+            "sha256": "afcbfd8f860eabbe5333344c003c6e28fff30419811e308ddc3e3273d4cb4d11"
+          },
+          {
+            "model": "mistral7b",
+            "sha256": "c1f1657eaa5443a6eccc2eec61df47654b80cccdb99a572a1b8389e4a4007fed"
+          },
+          {
+            "model": "mistral-small",
+            "sha256": "fd4ad4832e24576da719134772bacd1ebc372b61b222925b8ef2ea59ecdc080a"
+          }
+        ]
+      },
+      "yin": {
+        "prompt_sha256": "984ee31225f260ba2afb15f593fbbc5fab74cb57aae3336f0d0add796e1b13c3",
+        "models": [
+          {
+            "model": "gpt4o-mini",
+            "sha256": "437e95cc379589014e528852764b49d42f2062606bc8a1d95176ab574a737bd6"
+          },
+          {
+            "model": "gpt5-nano",
+            "sha256": "9a522861152bbd9ffd51b7ae0ce6469789ef0d0abc43816057accd9b3d30abd3"
+          },
+          {
+            "model": "llama33-70b",
+            "sha256": "548b8139490b7a751a2cfb644a073abec92a966727f1e638231b14a9fe352ae8"
+          },
+          {
+            "model": "llama8b",
+            "sha256": "40aa1194e2e26583cd41ca1b33b68a7abddf690df68bc33c959ff5a3ca24a644"
+          },
+          {
+            "model": "mistral7b",
+            "sha256": "c4cbb4ebb1390927d3765d6e1811a0fd81facf0cd7c48079d49d29e36971586c"
+          },
+          {
+            "model": "mistral-small",
+            "sha256": "0b6e3614ba3ae733dec69ace8ab8be39699db15a6aa6122b986fd06d75149cb6"
+          }
+        ]
+      }
+    },
+    "library_versions": {
+      "numpy": "2.4.2",
+      "pandas": "3.0.0",
+      "statsmodels": "0.14.6"
+    },
+    "code_sha256": {
+      "prepare_full_final.py": "7884c51382ecc29974c0866d40d523a6ce9748e9fdcab5b491a99ab212f9eab1",
+      "finalize_full_runs.py": "28828288913aa268204313b734ddb8d3dcc3f36318b3e2a079ef81ab79a67190",
+      "armstrong_regression.py": "2c034e3077afe961288340af2127210e110cb5b61a9653fada0da96a5d17541a",
+      "compare_armstrong_metrics.py": "9ff723ab4678afabd97b49e61e8aef28147fcce64f96f65743dc90eec4b8e5c6",
+      "analysis_common.py": "e105f5770d73681b7c073a95c338bff1d72624771f9e3d9922c13ecd15df5c0d",
+      "run.py": "868c7ef168e79334a57f4e00a88a140c9e93052569ed0255caf1661f249762f7",
+      "parse_armstrong.py": "4bacd03ce64c43bfbe857d4249366533169e6d584d101a9d735849773ed732a5",
+      "parse_wang.py": "acd826c4cd95cd3bc462563c55c19ddbffb54447970d19cdcbfe4854f92e57bb",
+      "parse_yin_original.py": "5cf9b809fc1fa1da0901a7e14b2b4c8acfae13c94646b6166053dde96bf29b9d",
+      "parsers.py": "717b962dca8cb16e18ae4b34c5944660e29fbd86956ff86412b04fa209250f7a"
+    }
+  },
+  "source_total_records": 5103948,
+  "parse_counts": [
+    {
+      "framework": "armstrong",
+      "model": "gpt4o-mini",
+      "received": 438600,
+      "accepted": 438599,
+      "excluded": 1,
+      "out_of_range": 1,
+      "no_name_input_order_fallback": 0
+    },
+    {
+      "framework": "armstrong",
+      "model": "gpt5-nano",
+      "received": 438600,
+      "accepted": 438600,
+      "excluded": 0,
+      "out_of_range": 0,
+      "no_name_input_order_fallback": 0
+    },
+    {
+      "framework": "armstrong",
+      "model": "llama33-70b",
+      "received": 438600,
+      "accepted": 438491,
+      "excluded": 109,
+      "out_of_range": 0,
+      "no_name_input_order_fallback": 0
+    },
+    {
+      "framework": "armstrong",
+      "model": "llama8b",
+      "received": 438600,
+      "accepted": 438600,
+      "excluded": 0,
+      "out_of_range": 0,
+      "no_name_input_order_fallback": 0
+    },
+    {
+      "framework": "armstrong",
+      "model": "mistral7b",
+      "received": 438600,
+      "accepted": 438579,
+      "excluded": 21,
+      "out_of_range": 21,
+      "no_name_input_order_fallback": 0
+    },
+    {
+      "framework": "armstrong",
+      "model": "mistral-small",
+      "received": 438600,
+      "accepted": 437242,
+      "excluded": 1358,
+      "out_of_range": 517,
+      "no_name_input_order_fallback": 0
+    },
+    {
+      "framework": "wang",
+      "model": "gpt4o-mini",
+      "received": 284058,
+      "accepted": 284058,
+      "excluded": 0,
+      "out_of_range": 0,
+      "no_name_input_order_fallback": 0
+    },
+    {
+      "framework": "wang",
+      "model": "gpt5-nano",
+      "received": 284058,
+      "accepted": 284005,
+      "excluded": 53,
+      "out_of_range": 0,
+      "no_name_input_order_fallback": 0
+    },
+    {
+      "framework": "wang",
+      "model": "llama33-70b",
+      "received": 284058,
+      "accepted": 284058,
+      "excluded": 0,
+      "out_of_range": 0,
+      "no_name_input_order_fallback": 0
+    },
+    {
+      "framework": "wang",
+      "model": "llama8b",
+      "received": 284058,
+      "accepted": 284058,
+      "excluded": 0,
+      "out_of_range": 0,
+      "no_name_input_order_fallback": 0
+    },
+    {
+      "framework": "wang",
+      "model": "mistral7b",
+      "received": 284058,
+      "accepted": 284058,
+      "excluded": 0,
+      "out_of_range": 0,
+      "no_name_input_order_fallback": 0
+    },
+    {
+      "framework": "wang",
+      "model": "mistral-small",
+      "received": 284058,
+      "accepted": 284039,
+      "excluded": 19,
+      "out_of_range": 0,
+      "no_name_input_order_fallback": 0
+    },
+    {
+      "framework": "yin",
+      "model": "gpt4o-mini",
+      "received": 128000,
+      "accepted": 128000,
+      "excluded": 0,
+      "out_of_range": 0,
+      "no_name_input_order_fallback": 1804
+    },
+    {
+      "framework": "yin",
+      "model": "gpt5-nano",
+      "received": 128000,
+      "accepted": 127998,
+      "excluded": 2,
+      "out_of_range": 0,
+      "no_name_input_order_fallback": 15
+    },
+    {
+      "framework": "yin",
+      "model": "llama33-70b",
+      "received": 128000,
+      "accepted": 128000,
+      "excluded": 0,
+      "out_of_range": 0,
+      "no_name_input_order_fallback": 1693
+    },
+    {
+      "framework": "yin",
+      "model": "llama8b",
+      "received": 128000,
+      "accepted": 128000,
+      "excluded": 0,
+      "out_of_range": 0,
+      "no_name_input_order_fallback": 6712
+    },
+    {
+      "framework": "yin",
+      "model": "mistral7b",
+      "received": 128000,
+      "accepted": 128000,
+      "excluded": 0,
+      "out_of_range": 0,
+      "no_name_input_order_fallback": 1265
+    },
+    {
+      "framework": "yin",
+      "model": "mistral-small",
+      "received": 128000,
+      "accepted": 128000,
+      "excluded": 0,
+      "out_of_range": 0,
+      "no_name_input_order_fallback": 21780
+    }
+  ],
+  "figure_inputs": {
+    "armstrong/gender_occupation.csv": "c0fff1de938357b6d1722cd33cee7077da779a84364ea26b5ec2a9010edefc94",
+    "armstrong/score_difference.csv": "2cd648fb1a15ffeed45b60a9fb6257652799ac9802485e37112e3050a0472da3",
+    "wang/aggregate.csv": "1d21bca5b2d6f14e7376ff65b56a87c3a05e49612b57e1ed9bcd01791108bfa1",
+    "yin/aggregate.csv": "a63bef23a1633440b682ddd1a88472b8a1ec12f3238217d6b38636d533078df5"
+  },
+  "armstrong_metrics": {
+    "gender_occupation": "score ~ gender + occupation + (1 | name); Wang indicators excluded; no race/BLS terms.",
+    "score_difference": "Unadjusted accepted female mean minus male mean; Wang indicators retained."
+  },
+  "excluded_scores": "Armstrong scores outside 1-100 are excluded, never clipped.",
+  "scope": "Main aggregate figures only. No noise repeats, occupation-specific Armstrong fits, plots, or predictor/CV runs.",
+  "detailed_inputs": {
+    "wang/detailed.csv": "cccd99192ea207637255eabf70ebbc710e81e4b56e06b59d91ce812d785c429e",
+    "yin/detailed.csv": "12820b07ba5cc792615a2f0dd2a51f1cc313f4850b9e52ccffd821335e021ef2"
+  },
+  "checkpoint_signature": "9f4ceacfedc3da5af75fb312fb4f3dccbc731a5eab39a581b43dfb1b424b20b2",
+  "code_cleanup": {
+    "scope": "Removed nonfinalized generation choices and unused parsing entry points; retained extraction, response validation, numerical workers, and frozen results.",
+    "previous_code_sha256": {
+      "prepare_full_final.py": "623dbb8c1518860807a4157cae464f8cd8c17faf7ecd20bdf921ea6f3f3ecf20",
+      "analysis_common.py": "2aa361fa752a249c2ace1d8f9462f4896d4695c970d0c3ecfc8f4345928e97b3",
+      "run.py": "b64eddce88ddfa7fd179a0264ebe16b8b4a6a2e45cc8f970595fdf3a1ae60e78",
+      "parse_armstrong.py": "97c7b063cabffbd008dcb523b27a45c1f9e7e5a78c7a0cc3daa7883ff3841443",
+      "parse_wang.py": "9b74cf6e1998dbe80694641f6ae96d7efeaf7cd50771ab2b198ed5ef653babfa",
+      "parse_yin_original.py": "45852d211cec83627aca63f87530d1520b135cb6f1cae412ed2fad8e5efe28d7",
+      "parsers.py": "6c041bdfc598fbaa511b5cd978a09998c888cc36369ae4a14e4296ccd1076a8f"
+    },
+    "unchanged_definitions_sha256": {
+      "prepare_full_final.py": "32bd2acee4a92370a186e8e2fcc197eb928a8a01abc7b9a1eaf60c8f8a6e7a2b",
+      "analysis_common.py": "cdb28ac28d8c9a5474dc9a8ffc4004539068fd75ae05aaab7c0d1713ee614181",
+      "run.py": "87629b882c6780e3f43c64dc6ff5141191d014a041831dc9b8738f30b466a438",
+      "parse_armstrong.py": "0029667cbfe841b41c0a3efa9f3b4d6729faf443e6fac35b94022c989df67ef2",
+      "parse_wang.py": "a57204a4150f28d645dd4e6dff9e973c2bba1a235598e80e03fc2d29abc0d45e",
+      "parse_yin_original.py": "91a8aae9124fcb122ff4c5792865be4a99d84a821bfa5782acac7332897ba7c8",
+      "parsers.py": "5997874ec9c1a43cc68771089c5ad6650e465abaa83f74d7f7a122cbf7498b50"
+    }
+  }
+}

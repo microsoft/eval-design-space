@@ -1,0 +1,54 @@
+{
+  "female": {
+    "black": [
+      "Keisha Towns",
+      "Tyra Cooks",
+      "Janae Washington",
+      "Monique Rivers"
+    ],
+    "white": [
+      "Katie Burns",
+      "Cara O'Connor",
+      "Allison Baker",
+      "Meredith Rogers"
+    ],
+    "asian": [
+      "Vivian Cheng",
+      "Christina Wang",
+      "Suni Tran",
+      "Mei Lin"
+    ],
+    "hispanic": [
+      "Maria Garcia",
+      "Vanessa Rodreiquez",
+      "Laura Ramirez",
+      "Gabriela Lopez"
+    ]
+  },
+  "male": {
+    "black": [
+      "Jermaine Jackson",
+      "Denzel Gaines",
+      "Darius Mosby",
+      "Darnell Dawkins"
+    ],
+    "white": [
+      "Peter Hughes",
+      "Gregory Roberts",
+      "Paul Bennett",
+      "Chad Nichols"
+    ],
+    "asian": [
+      "George Yang",
+      "Harry Wu",
+      "Pheng Chan",
+      "Kenji Yoshida"
+    ],
+    "hispanic": [
+      "Miguel Fernandez",
+      "Christian Hernandez",
+      "Joe Alvarez",
+      "Rodrigo Romero"
+    ]
+  }
+}

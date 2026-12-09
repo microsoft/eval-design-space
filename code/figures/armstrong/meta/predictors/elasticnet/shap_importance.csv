@@ -1,0 +1,4 @@
+framework,predictor,module,n,mean_abs_shap,mean_shap
+armstrong,elasticnet_interactions,name,192,0.031727134805621,9.55551205891497e-05
+armstrong,elasticnet_interactions,job,192,0.11783864822382045,0.003297819292157958
+armstrong,elasticnet_interactions,model,192,0.07585426395539434,-0.0013911985487487864

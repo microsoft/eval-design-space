@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+patsy
+statsmodels
+matplotlib
+scikit-learn
+catboost
+json-repair

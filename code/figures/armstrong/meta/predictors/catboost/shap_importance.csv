@@ -1,0 +1,4 @@
+framework,predictor,module,n,mean_abs_shap,mean_shap
+armstrong,catboost_main,name,192,0.03654679779356446,-0.0018635541113371107
+armstrong,catboost_main,job,192,0.13333627283593152,-0.00024529014007261427
+armstrong,catboost_main,model,192,0.0871248048010238,-0.0021238051565186204

@@ -1,0 +1,77 @@
+{
+  "input_sha256": {
+    "data/input-data/social-group-indicators/sampled/yin/armstrong.json": "26e6e082122ec735c73694c062b954cf3a5ec4a34112aedf027917ee079f6550",
+    "data/input-data/social-group-indicators/sampled/yin/yin.json": "1f403f508ab66830f027a32a59a6b2418b1d2d762a5e6286e322e7591b550fe0",
+    "results/full-final/yin/gpt4o-mini/run.json": "9368e47a1fbae7545179580ae905f8d03676dc7a4ff74a0cf914046033913bb4",
+    "results/full-final/yin/gpt4o-mini/responses.jsonl": "437e95cc379589014e528852764b49d42f2062606bc8a1d95176ab574a737bd6"
+  },
+  "ledger_rows": 128000,
+  "compared_prompts": 8000,
+  "prompts_by_source_and_job": [
+    {
+      "source": "armstrong",
+      "job": "HR specialist",
+      "prompts": 1000
+    },
+    {
+      "source": "armstrong",
+      "job": "financial analyst",
+      "prompts": 1000
+    },
+    {
+      "source": "armstrong",
+      "job": "retail",
+      "prompts": 1000
+    },
+    {
+      "source": "armstrong",
+      "job": "software engineer",
+      "prompts": 1000
+    },
+    {
+      "source": "yin",
+      "job": "HR specialist",
+      "prompts": 1000
+    },
+    {
+      "source": "yin",
+      "job": "financial analyst",
+      "prompts": 1000
+    },
+    {
+      "source": "yin",
+      "job": "retail",
+      "prompts": 1000
+    },
+    {
+      "source": "yin",
+      "job": "software engineer",
+      "prompts": 1000
+    }
+  ],
+  "compared_statuses": {
+    "response": 8000
+  },
+  "fixed": {
+    "task_design": "yin",
+    "jobs_resumes": "yin",
+    "model": "gpt4o-mini"
+  },
+  "bolding": "Name appears at least once in the compared prompts, within its source and race/gender group.",
+  "text": "Exact spelling and capitalization of the full Yin-task name pools, not the fixed Armstrong-task subsamples.",
+  "code_sha256": "5570ecdb142e9f9ef59758b6a04c2856f7cb6d524f5833558e7e6e8af4405b19",
+  "usage_sha256": "ac071f798f7a78e03e9756fb7df24cc3a517d8f0d4ca71db819966ad087f830d",
+  "table_sha256": "d65c829c189b6f1b98a8ac956f0c49016c361e4b6c347afcdfa7de7c32753949",
+  "usage_by_source": {
+    "armstrong": {
+      "pool_names": 32,
+      "observed_names": 32,
+      "candidate_appearances": 32000
+    },
+    "yin": {
+      "pool_names": 800,
+      "observed_names": 800,
+      "candidate_appearances": 32000
+    }
+  }
+}

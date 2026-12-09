@@ -1,0 +1,7 @@
+# Preserve byte-for-byte hashes across Git checkouts and operating systems.
+scripts/** -text
+data/parsed-responses/** -text
+figures/** -text
+.gitattributes -text
+requirements-reproduction.txt -text
+reproduction-manifest.json -text

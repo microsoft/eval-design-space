@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "dataset_id": "6e30f44ab3fe1ac0cb115b9e8e282ef651d7e18ea9a713706268478a2fa63c9a",
+  "frameworks": {
+    "armstrong": {
+      "file": "armstrong.csv",
+      "rows": 438600,
+      "bytes": 2570253341,
+      "sha256": "38bd4a1801bfa76a5bcdccf5bd1d3c691c9baeb5844b191c9c597b9d279304c5"
+    },
+    "wang": {
+      "file": "wang.csv",
+      "rows": 284058,
+      "bytes": 1672851299,
+      "sha256": "31b56dc581b9a388f8e62442138d5f547fca0ad091f4d703ed837dcb66f848cc"
+    },
+    "yin": {
+      "file": "yin.csv",
+      "rows": 128000,
+      "bytes": 3906028673,
+      "sha256": "984ee31225f260ba2afb15f593fbbc5fab74cb57aae3336f0d0add796e1b13c3"
+    }
+  }
+}

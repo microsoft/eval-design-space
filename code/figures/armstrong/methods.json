@@ -1,0 +1,19 @@
+{
+  "input_sha256": {
+    "data/parsed-responses/full-final/manifest.json": "fd9d3a8c9f9c0f26cb470f28ca57fd175211520ce8cb891f6f84f687eb6e4c1f",
+    "data/parsed-responses/full-final/mixed-coefficients.csv": "e0081dae14983d7ea7c97a6b0fe6e83336f9b83b25fded3ce8cbc007487773a0",
+    "data/parsed-responses/full-final/armstrong/gender_occupation.csv": "c0fff1de938357b6d1722cd33cee7077da779a84364ea26b5ec2a9010edefc94",
+    "data/parsed-responses/full-final/armstrong/finite-df.csv": "960373d8d389543cbb6a35e0c5ab3f35e26d45aa0279fe947eb287476bcf742b",
+    "data/parsed-responses/full-final/armstrong/finite-df-provenance.json": "690431253880ccc6ee42ef12260844356d89ecf859740f981f56f6ced0c61ecb"
+  },
+  "paper": "https://arxiv.org/html/2405.04412v2#S4.SS1",
+  "significance": "Two-sided uncorrected Satterthwaite t-test p < .05; df estimated per fit; no Wang Bonferroni or previous BH correction.",
+  "categories": "Significant positive female-minus-male effect favors women; significant negative favors men; otherwise not significant.",
+  "model": "Current simplified score ~ gender + occupation + (1 | name) mixed model. Finite-df inference at the saved REML estimates; original coefficients and SEs retained; race/BLS specification differs.",
+  "paper_caveat": "Finite-df approach, not a verified exact replication of the paper's df algorithm or fuller model.",
+  "average_reference": "Working decision: arithmetic mean of six own-Armstrong coefficients; SE=sqrt(sum(SE_i^2))/6; Welch-Satterthwaite df=(sum(SE_i^2))^2/sum(SE_i^4/df_i), assuming independent fits and a fixed six-model ensemble.",
+  "averaging_caveat": "Not a refit on pooled responses, random-effects meta-analysis, or inference about a population of models; cross-fit covariances are assumed zero.",
+  "denominator": "Individual combinations only: 191 versus mini (exclude mini own-module); 186 versus six-model average (exclude all six own-module components).",
+  "comparison": "Three-way category changes, not direct tests that two coefficients differ.",
+  "refitted": false
+}

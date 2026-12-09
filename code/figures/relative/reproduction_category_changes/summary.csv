@@ -1,0 +1,10 @@
+framework,reference_model,reference_indicators,reference_jobs_resumes,reference_category,n_changed_modules,compared_combinations,category_changes,flip_rate_percent,share_of_all_flips_percent,middle_crossings,direction_reversals,cumulative_category_changes,cumulative_share_of_all_flips_percent,total_compared_combinations,total_category_changes
+armstrong,gpt4o-mini,armstrong,armstrong,favors_women,1,15,2,13.333333333333334,2.7777777777777777,2,0,2,2.7777777777777777,191,72
+armstrong,gpt4o-mini,armstrong,armstrong,favors_women,2,71,31,43.66197183098591,43.05555555555556,31,0,33,45.833333333333336,191,72
+armstrong,gpt4o-mini,armstrong,armstrong,favors_women,3,105,39,37.142857142857146,54.166666666666664,37,2,72,100.0,191,72
+wang,gpt4o-mini,wang,wang,favors_women,1,19,4,21.05263157894737,2.0202020202020203,4,0,4,2.0202020202020203,377,198
+wang,gpt4o-mini,wang,wang,favors_women,2,118,44,37.28813559322034,22.22222222222222,44,0,48,24.242424242424242,377,198
+wang,gpt4o-mini,wang,wang,favors_women,3,240,150,62.5,75.75757575757575,150,0,198,100.0,377,198
+yin,gpt4o-mini,yin,yin,favors_women,1,15,8,53.333333333333336,5.194805194805195,8,0,8,5.194805194805195,191,154
+yin,gpt4o-mini,yin,yin,favors_women,2,71,52,73.2394366197183,33.76623376623377,52,0,60,38.96103896103896,191,154
+yin,gpt4o-mini,yin,yin,favors_women,3,105,94,89.52380952380952,61.03896103896104,94,0,154,100.0,191,154
