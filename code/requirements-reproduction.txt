@@ -4,7 +4,7 @@ anyio==4.12.1
 azure-core==1.38.1
 azure-identity==1.25.3
 catboost==1.2.8
-certifi==2026.04.22
+certifi==2026.10.18
 cffi==2.0.0
 charset-normalizer==3.4.4
 colorama==0.4.6
