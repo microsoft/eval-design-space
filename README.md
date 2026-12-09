@@ -1,5 +1,4 @@
 # Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening
-[![arXiv](https://www.microsoft.com/en-us/research/publication/genai-evaluation-results-are-largely-artifacts-of-evaluation-design-choices-evidence-from-audit-studies-of-resume-screening/)
 
 We propose a natural instantiation of Integrative Experimental Design for AI
 evaluation, using prior studies as empirically grounded design choices for
@@ -254,14 +253,14 @@ figures from the supplied prepared inputs.
 
 If you use this code or data, please cite:
 
-[Flexibility and Fragility in Generative AI Evaluation: Lessons from Audit Studies of Resume Screening](https://arxiv.org/abs/ARXIV_NUMBER).
+[Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening](https://www.microsoft.com/en-us/research/publication/genai-evaluation-results-are-largely-artifacts-of-evaluation-design-choices-evidence-from-audit-studies-of-resume-screening/).
 Nicole Meister, Hannah Cha, Mohammed Alsobay, Alexandra Chouldechova, P. Alex Dow,
 Carlos Guestrin, Jennifer Wortman Vaughan, Hanna Wallach, Tatsunori Hashimoto,
 and Solon Barocas. 2026.
 
 ```bibtex
 @misc{meister_2026,
-  title={Flexibility and Fragility in Generative AI Evaluation: Lessons from Audit Studies of Resume Screening},
+  title={Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening},
   author={Nicole Meister and Hannah Cha and Mohammed Alsobay and Alexandra Chouldechova and P. Alex Dow and Carlos Guestrin and Jennifer Wortman Vaughan and Hanna Wallach and Tatsunori Hashimoto and Solon Barocas},
   year={2026},
   eprint={ARXIV_NUMBER},
