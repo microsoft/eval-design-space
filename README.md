@@ -9,7 +9,7 @@ experiments** by combinatorially varying social group indicators (including
 names), job-resume bundles, and models across three baseline task designs:
 Armstrong, Wang, and Yin.
 
-**Preprint:** [Flexibility and Fragility in Generative AI Evaluation: Lessons from Audit Studies of Resume Screening](https://arxiv.org/abs/ARXIV_NUMBER).
+**Preprint:** [Flexibility and Fragility in Generative AI Evaluation: Lessons from Audit Studies of Resume Screening](https://www.microsoft.com/en-us/research/publication/genai-evaluation-results-are-largely-artifacts-of-evaluation-design-choices-evidence-from-audit-studies-of-resume-screening/).
 [Nicole Meister](https://nicolemeister.github.io/),
 [Hannah Cha](https://www.hannahcha.com/),
 [Mohammed Alsobay](https://malsobay.com/),
